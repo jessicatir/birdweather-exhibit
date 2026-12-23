@@ -46,18 +46,10 @@ const List<SpeciesOverride> speciesOverrides = [
     displayCommonName: "Western Flycatcher",
     displayScientificName: "Empidonax difficilis",
     displayDescription:
-        "The Western Flycatcher is a small olive-and-yellow flycatcher of "
-        "western forests, named for the way it darts out from a perch to snap "
-        "up flying insects. Until recently it was split into two species: the "
-        "coastal Pacific-slope and the inland Cordilleran Flycatcher. In 2023, "
-        "ornithologists merged them back into a single species, the Western "
-        "Flycatcher — a reminder that scientific understanding keeps "
-        "evolving. It favors shaded forests near flowing water, especially "
-        "canyons and ravines where breaks in the canopy create insect-rich "
-        "hunting grounds. Like other Empidonax flycatchers, it is far easier "
-        "to recognize by its sharp call than by sight, and males sing "
-        "persistently through the early weeks of nesting season.\n\n"
-        "(Cornell Lab of Ornithology All About Birds)",
+        "Until recently it was split into two species: the coastal "
+        "Pacific-slope and the inland Cordilleran Flycatcher. In 2023, "
+        "ornithologists merged them back into one — a reminder that "
+        "scientific understanding keeps evolving.",
     // Pinned so both columns match (otherwise each picks its own subspecies
     // photo — Top Detections by count, recent detections by recency). Swap to a
     // Pacific-slope image here if preferred.
