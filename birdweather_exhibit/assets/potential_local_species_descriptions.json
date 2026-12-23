@@ -529,7 +529,7 @@
       "id": "268",
       "commonName": "Killdeer",
       "scientificName": "Charadrius vociferus",
-      "description": "Killdeer fake a broken wing, crying pitifully to lure predators away from their nests, but charge at cows and horses instead. Chicks hatched on gravel rooftops have survived leaps from seven-story buildings.",
+      "description": "To lure predators away from its nest, a Killdeer fakes a broken wing, crying pitifully. Cows and horses get a different trick: they might step on the eggs, so the Killdeer puffs up and charges at them.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -826,7 +826,7 @@
       "id": "964",
       "commonName": "Olive-sided Flycatcher",
       "scientificName": "Contopus cooperi",
-      "description": "They migrate up to 7,000 miles between North American forests and South America. Their song sounds like 'quick-three-beers,' and they chase hawks and ravens away from their nesting areas.",
+      "description": "Listen for a loud 'quick, three beers!' from the top of a dead tree. Some Olive-sided Flycatchers migrate up to 7,000 miles between Alaska and Bolivia.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1115,7 +1115,7 @@
       "id": "64",
       "commonName": "Ring-necked Pheasant",
       "scientificName": "Phasianus colchicus",
-      "description": "These Asian immigrants arrived in North America in the 1880s. Males have iridescent copper-and-gold plumage and a rooster-like crow heard up to a mile away.",
+      "description": "Ring-necked Pheasants come from Asia. Early attempts to bring them to the U.S. failed. The first release that took hold was in Oregon's Willamette Valley in 1881, and pheasants soon spread across the Northwest.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Connecticut DEEP Wildlife Division", "Audubon Magazine"]
     },
     {
@@ -1171,7 +1171,7 @@
       "id": "132",
       "commonName": "Red Crossbill",
       "scientificName": "Loxia curvirostra",
-      "description": "Their crossed bill tips pry open tightly closed conifer cones to get at the seeds. They can breed whenever they find a big cone crop, even in winter, making them one of the few North American birds that might nest in January.",
+      "description": "Crossed bill tips let these finches pry open tight conifer cones to reach the seeds. When they find a big cone crop, they can nest in almost any month, even in the depths of winter.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Rocky Mountain National Park", "Maine Coast Heritage Trust"]
     },
     {
@@ -1436,7 +1436,7 @@
       "id": "98",
       "commonName": "Eurasian Wigeon",
       "scientificName": "Mareca penelope",
-      "description": "Their species name, 'penelope,' honors Odysseus's wife from Greek myth, who was rescued by a duck after being thrown into the ocean. Rare in North America, eastern visitors likely come from Iceland; western ones may come from eastern Asia.",
+      "description": "Their species name, penelope, recalls a Greek legend in which a duck saved Penelope, wife of Odysseus, from the sea. A few visit North America each winter, and West Coast birds probably come from Siberia.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Wigeon Banding Recovery Data", "Greek Mythology and Bird Names"]
     },
     {
@@ -1807,14 +1807,14 @@
       "id": "656",
       "commonName": "Whimbrel",
       "scientificName": "Numenius phaeopus",
-      "description": "Some Whimbrels fly non-stop for over 4,000 miles from Alaska to South America, fueled by fat that can make up to 55% of their body weight. Their long, curved bills pull crabs and worms from deep burrows in mudflats.",
+      "description": "Whimbrels from Alaska fly nonstop for thousands of miles to reach South America. Their long, curved bills pull crabs and worms from burrows in the mud.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Long-distance Flight Research"]
     },
     {
       "id": "619",
       "commonName": "Allen's Hummingbird",
       "scientificName": "Selasphorus sasin",
-      "description": "Among the most pugnacious hummingbirds, they fearlessly attack birds many times their size, even hawks, crows, and humans. Their courtship dives from up to 100 feet make loud buzzing sounds with their tail feathers.",
+      "description": "To court a female, a male Allen's Hummingbird swings back and forth in wide arcs, then climbs up to 100 feet and dives. At the bottom he spreads his tail, and the feathers make a sharp trill.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Hummingbird Territorial Behavior", "California Coastal Studies"]
     },
     {
@@ -1828,7 +1828,7 @@
       "id": "2082",
       "commonName": "Franklin's Gull",
       "scientificName": "Leucophaeus pipixcan",
-      "description": "These 'prairie gulls' breed mainly in inland freshwater marshes, unusual for gulls. They follow plows to catch stirred-up insects, and migrate over 5,000 miles to the Pacific coast of South America.",
+      "description": "Franklin's Gulls nest in prairie marshes, far from any ocean. In farm country, flocks follow plows to snap up worms and grubs. In winter they fly all the way to the coasts of Peru and Chile.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Prairie Gull Studies", "Agricultural Bird Benefits"]
     },
     {
@@ -1933,7 +1933,7 @@
       "id": "3048",
       "commonName": "Surf Scoter",
       "scientificName": "Melanitta perspicillata",
-      "description": "These sea ducks dive right through crashing surf to forage for mussels, clams, and other shellfish, and in winter they gather in rafts numbering in the thousands. Males have distinctive white head patches and colorful bills.",
+      "description": "These sea ducks dive right through crashing surf to catch mussels, clams, and other shellfish. In winter they gather in rafts that can number in the thousands. Males have bold white head patches and colorful bills.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sea Duck Studies", "Coastal Bird Research"]
     },
     {
@@ -2115,7 +2115,7 @@
       "id": "1400",
       "commonName": "Swainson's Hawk",
       "scientificName": "Buteo swainsoni",
-      "description": "These hawks migrate over 6,000 miles to Argentina, some in just six weeks, in flocks called 'kettles' that can include thousands. They follow farm equipment to catch insects and eat vast numbers of grasshoppers and crickets.",
+      "description": "Some Swainson's Hawks fly more than 6,000 miles to Argentina each fall. Along the way they ride rising warm air together, circling in swirling flocks called kettles that can hold thousands of hawks.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Raptor Migration Studies", "Agricultural Bird Benefits"]
     },
     {
