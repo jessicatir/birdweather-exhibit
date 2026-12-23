@@ -189,7 +189,7 @@
       "id": "639",
       "commonName": "Lesser Goldfinch",
       "scientificName": "Spinus psaltria",
-      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, creating regional dialects. Though smaller than Lawrence's Goldfinches, they dominate their larger cousins, eating first at feeders.",
+      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, creating regional dialects. Where they overlap in California, they dominate the larger Lawrence's Goldfinch, eating first at feeders.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -277,7 +277,7 @@
       "id": "103",
       "commonName": "Eurasian Collared-Dove",
       "scientificName": "Streptopelia decaocto",
-      "description": "These doves reached North America after several escaped a Bahamian pet shop during a mid-1970s burglary. Unlike most birds, they can drink head-down, sucking up water like drinking through a straw.",
+      "description": "These doves reached North America after a few escaped a Bahamian pet shop in a mid-1970s burglary and the owner released the other 50. Unlike most birds, they can drink head-down, sucking up water like a straw.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -529,7 +529,7 @@
       "id": "268",
       "commonName": "Killdeer",
       "scientificName": "Charadrius vociferus",
-      "description": "Killdeer fake a broken wing, crying pitifully to lure predators away from their nests\u2014but they charge at cows and horses instead. Some chicks have survived leaps from seven-story buildings.",
+      "description": "Killdeer fake a broken wing, crying pitifully to lure predators away from their nests, but charge at cows and horses instead. Chicks hatched on gravel rooftops have survived leaps from seven-story buildings.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -540,7 +540,7 @@
       "id": "809",
       "commonName": "Common Nighthawk",
       "scientificName": "Chordeiles minor",
-      "description": "Courting males dive at breakneck speed, pulling out just meters from the ground with a deep boom as air rushes across their wingtips. Despite the name, they aren't hawks, and they're active at dawn and dusk.",
+      "description": "In courtship, they dive at breakneck speed, pulling out just meters from the ground with a deep boom as air rushes across their wingtips. Despite the name, they aren't hawks, and they're active at dawn and dusk.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -683,7 +683,7 @@
       "id": "767",
       "commonName": "Wilson's Warbler",
       "scientificName": "Cardellina pusilla",
-      "description": "These tiny yellow warblers weigh about as much as two pennies, yet some travel over 5,000 miles twice a year. To beat cowbirds, they sometimes build a new nest floor right over a cowbird egg, burying it.",
+      "description": "These tiny yellow warblers weigh about as much as two pennies, yet some travel over 5,000 miles twice a year. When a cowbird lays an egg in their nest, they sometimes build a new floor right over it.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -727,7 +727,7 @@
       "id": "1788",
       "commonName": "Willow Flycatcher",
       "scientificName": "Empidonax traillii",
-      "description": "They look almost identical to Alder Flycatchers, but give themselves away with a 'fitz-bew' song that sounds like a sneeze. They nest in dense willow and alder thickets near water.",
+      "description": "They look almost identical to Alder Flycatchers, but give themselves away with a 'fitz-bew' song that sounds like a sneeze. They prefer dense willow and alder thickets near water.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -738,7 +738,7 @@
       "id": "470",
       "commonName": "Red-tailed Hawk",
       "scientificName": "Buteo jamaicensis",
-      "description": "North America's most common hawk, with eyesight 8 times sharper than ours. Their piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a Bald Eagle.",
+      "description": "North America's most common hawk, with eyesight 8 times sharper than ours. Their piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a different species like a Bald Eagle.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -826,7 +826,7 @@
       "id": "964",
       "commonName": "Olive-sided Flycatcher",
       "scientificName": "Contopus cooperi",
-      "description": "They migrate up to 7,000 miles between North American forests and South America. Perched atop tall dead trees, they sing a song that sounds like 'quick-three-beers' and chase off hawks and ravens.",
+      "description": "They migrate up to 7,000 miles between North American forests and South America. Their song sounds like 'quick-three-beers,' and they chase hawks and ravens away from their nesting areas.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1115,7 +1115,7 @@
       "id": "64",
       "commonName": "Ring-necked Pheasant",
       "scientificName": "Phasianus colchicus",
-      "description": "Brought from Asia in the 1880s, males have iridescent copper-and-gold plumage and a rooster-like crow heard up to a mile away. Powerful breast muscles let them burst nearly straight up into the air.",
+      "description": "These Asian immigrants arrived in North America in the 1880s. Males have iridescent copper-and-gold plumage and a rooster-like crow heard up to a mile away.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Connecticut DEEP Wildlife Division", "Audubon Magazine"]
     },
     {
@@ -1164,14 +1164,14 @@
       "id": "346",
       "commonName": "Common Redpoll",
       "scientificName": "Acanthis flammea",
-      "description": "They can survive -65°F by growing 31% more plumage in winter and tunneling into snow for overnight shelter. Banded birds have traveled from Michigan to Siberia and Belgium to China.",
+      "description": "They can survive -65°F by growing 31% more plumage by weight in winter and tunneling into snow for overnight shelter. Banded birds have traveled from Michigan to Siberia and Belgium to China.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Be Your Own Birder", "South Dakota Birds and Birding"]
     },
     {
       "id": "132",
       "commonName": "Red Crossbill",
       "scientificName": "Loxia curvirostra",
-      "description": "Their crossed bill tips pry open tightly closed conifer cones to get at the seeds. They can breed whenever they find a big cone crop, even in winter, making them one of the few birds that might nest in January.",
+      "description": "Their crossed bill tips pry open tightly closed conifer cones to get at the seeds. They can breed whenever they find a big cone crop, even in winter, and might nest in January.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Rocky Mountain National Park", "Maine Coast Heritage Trust"]
     },
     {
@@ -1366,7 +1366,7 @@
       "id": "1785",
       "commonName": "Least Flycatcher",
       "scientificName": "Empidonax minimus",
-      "description": "These tiny flycatchers find a mate and raise independent young in just 58 days. Small but fearless, they chase birds as big as Blue Jays from their territory, singing 'che-bec' over and over.",
+      "description": "These tiny flycatchers find a mate and raise independent young in just 58 days. Small but fearless, they chase birds as big as Blue Jays from their territory, and sing 'che-bec' over and over in breeding season.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Empidonax Flycatcher Studies", "Breeding Bird Survey Data"]
     },
     {
@@ -1436,7 +1436,7 @@
       "id": "98",
       "commonName": "Eurasian Wigeon",
       "scientificName": "Mareca penelope",
-      "description": "Their species name, 'penelope,' honors Odysseus's wife from Greek myth, who was rescued by a duck after being thrown into the ocean. The rare visitors seen here likely come from Iceland or eastern Asia.",
+      "description": "Their species name, 'penelope,' honors Odysseus's wife from Greek myth, who was rescued by a duck after being thrown into the ocean. Rare in North America, eastern visitors likely come from Iceland; western ones may come from eastern Asia.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Wigeon Banding Recovery Data", "Greek Mythology and Bird Names"]
     },
     {
@@ -1499,7 +1499,7 @@
       "id": "1994",
       "commonName": "Bullock's Oriole",
       "scientificName": "Icterus bullockii",
-      "description": "These flame-orange acrobats dangle upside down from branches as they forage and weave their hanging nests. Both males and females sing—the male more sweetly, the female often more.",
+      "description": "These flame-orange acrobats dangle upside down from branches as they forage and weave their hanging nests. Both males and females sing—the male more sweetly, the female often more prolifically.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Oriole Hybridization Studies", "William Swainson 1827 Species Descriptions"]
     },
     {
@@ -1576,7 +1576,7 @@
       "id": "1288",
       "commonName": "American Pipit",
       "scientificName": "Anthus rubescens",
-      "description": "Rather than hopping, pipits stride across open ground while pumping their tails up and down. In breeding season they climb high into the sky singing, then parachute down with wings and tail spread.",
+      "description": "Pipits rarely hop; they stride across open ground while pumping their tails up and down. In breeding season they climb high into the sky singing, then parachute down with wings and tail spread.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Arctic Breeding Bird Studies", "Pipit Migration Research"]
     },
     {
@@ -1709,7 +1709,7 @@
       "id": "582",
       "commonName": "Least Sandpiper",
       "scientificName": "Calidris minutilla",
-      "description": "The world's smallest sandpipers weigh less than an ounce, yet fly from Arctic breeding grounds to South America. Look for their yellowish legs—similar 'peeps' have black legs.",
+      "description": "The world's smallest sandpipers weigh less than an ounce, yet their migrations can take them from the Arctic to South America. Look for their yellowish legs—similar 'peeps' have black legs.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sandpiper Studies", "Shorebird Identification Research"]
     },
     {
@@ -1807,14 +1807,14 @@
       "id": "656",
       "commonName": "Whimbrel",
       "scientificName": "Numenius phaeopus",
-      "description": "Some Whimbrels fly non-stop for over 4,000 miles from Alaska to South America, fueled by fat that can make up 55% of their body weight. Their long, curved bills pull crabs and worms from deep burrows in mudflats.",
+      "description": "Some Whimbrels fly non-stop for over 4,000 miles from Alaska to South America, fueled by fat that can make up to 55% of their body weight. Their long, curved bills pull crabs and worms from deep burrows in mudflats.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Long-distance Flight Research"]
     },
     {
       "id": "619",
       "commonName": "Allen's Hummingbird",
       "scientificName": "Selasphorus sasin",
-      "description": "Among the most pugnacious hummingbirds, they fearlessly attack birds many times their size, even hawks, crows, and humans. In courtship, males dive from up to 100 feet, making loud buzzing sounds with their tail feathers.",
+      "description": "Among the most pugnacious hummingbirds, they fearlessly attack birds many times their size, even hawks, crows, and humans. Their courtship dives from up to 100 feet make loud buzzing sounds with their tail feathers.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Hummingbird Territorial Behavior", "California Coastal Studies"]
     },
     {
@@ -1828,7 +1828,7 @@
       "id": "2082",
       "commonName": "Franklin's Gull",
       "scientificName": "Leucophaeus pipixcan",
-      "description": "These 'prairie gulls' breed in inland freshwater marshes rather than on the coast. They're famous for following farm equipment to catch insects stirred up by plowing, and migrate over 5,000 miles to the Pacific coast of South America.",
+      "description": "These 'prairie gulls' breed mainly in inland freshwater marshes rather than on the coast. They're famous for following farm equipment to catch insects stirred up by plowing, and migrate over 5,000 miles to South America.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Prairie Gull Studies", "Agricultural Bird Benefits"]
     },
     {
@@ -1933,7 +1933,7 @@
       "id": "3048",
       "commonName": "Surf Scoter",
       "scientificName": "Melanitta perspicillata",
-      "description": "These sea ducks dive right through crashing surf to forage for mussels, clams, and other shellfish. Males have distinctive white head patches and colorful bills, and in winter they gather in rafts numbering in the thousands.",
+      "description": "These sea ducks dive right through crashing surf to forage for mussels, clams, and other shellfish, and in winter they gather in rafts numbering in the thousands. Males have distinctive white head patches and colorful bills.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sea Duck Studies", "Coastal Bird Research"]
     },
     {
@@ -2115,7 +2115,7 @@
       "id": "1400",
       "commonName": "Swainson's Hawk",
       "scientificName": "Buteo swainsoni",
-      "description": "These hawks migrate over 6,000 miles to Argentina, some in just six weeks, traveling in flocks of thousands. They follow farm equipment to catch insects and eat vast numbers of grasshoppers and crickets.",
+      "description": "These hawks migrate over 6,000 miles to Argentina, some in just six weeks, in flocks that can include thousands. They follow farm equipment to catch insects and eat vast numbers of grasshoppers and crickets.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Raptor Migration Studies", "Agricultural Bird Benefits"]
     },
     {
@@ -2157,7 +2157,7 @@
       "id": "604",
       "commonName": "Sharp-tailed Grouse",
       "scientificName": "Tympanuchus phasianellus",
-      "description": "At display grounds called leks, males bend low with tails pointed skyward, stamp their feet so fast they blur, and inflate purple air sacs to coo. Their dances inspired traditional Native American dances still practiced today.",
+      "description": "At display grounds called leks, males bend low with tails pointed skyward, stamp their feet so fast they blur, and inflate purple air sacs to coo. The Northern Tutchone people's Grouse Dance, still practiced today, draws on these displays.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Grouse Lekking Studies", "Native American Cultural Traditions"]
     }
   ]
