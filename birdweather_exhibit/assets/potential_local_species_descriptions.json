@@ -189,7 +189,7 @@
       "id": "639",
       "commonName": "Lesser Goldfinch",
       "scientificName": "Spinus psaltria",
-      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, creating regional dialects. Where they overlap in California, they dominate the larger Lawrence's Goldfinch, eating first at feeders.",
+      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, creating regional dialects. They flock with American Goldfinches, Pine Siskins, House Finches and even Western Bluebirds.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -683,7 +683,7 @@
       "id": "767",
       "commonName": "Wilson's Warbler",
       "scientificName": "Cardellina pusilla",
-      "description": "These tiny yellow warblers weigh about as much as two pennies, yet some travel over 5,000 miles twice a year. When a cowbird lays an egg in their nest, they sometimes build a new floor right over it.",
+      "description": "These tiny yellow warblers weigh about as much as two pennies, yet some travel over 5,000 miles twice a year. Males wear black caps that make them look like they have on tiny berets.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -727,7 +727,7 @@
       "id": "1788",
       "commonName": "Willow Flycatcher",
       "scientificName": "Empidonax traillii",
-      "description": "They look almost identical to Alder Flycatchers, but give themselves away with a 'fitz-bew' song that sounds like a sneeze. They prefer dense willow and alder thickets near water.",
+      "description": "They look almost identical to Alder Flycatchers, but give themselves away with a 'fitz-bew' song that sounds like a sneeze. They're habitat specialists of dense willow and alder thickets near water.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -738,7 +738,7 @@
       "id": "470",
       "commonName": "Red-tailed Hawk",
       "scientificName": "Buteo jamaicensis",
-      "description": "North America's most common hawk, with eyesight 8 times sharper than ours. Their piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a different species like a Bald Eagle.",
+      "description": "North America's most common hawk, with eyesight 8 times sharper than ours. Their piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a Bald Eagle.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1164,14 +1164,14 @@
       "id": "346",
       "commonName": "Common Redpoll",
       "scientificName": "Acanthis flammea",
-      "description": "They can survive -65°F by growing 31% more plumage by weight in winter and tunneling into snow for overnight shelter. Banded birds have traveled from Michigan to Siberia and Belgium to China.",
+      "description": "They survive temperatures down to -65°F by growing extra winter plumage and tunneling into snow for overnight shelter. Banded birds have traveled from Michigan to Siberia and Belgium to China.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Be Your Own Birder", "South Dakota Birds and Birding"]
     },
     {
       "id": "132",
       "commonName": "Red Crossbill",
       "scientificName": "Loxia curvirostra",
-      "description": "Their crossed bill tips pry open tightly closed conifer cones to get at the seeds. They can breed whenever they find a big cone crop, even in winter, and might nest in January.",
+      "description": "Their crossed bill tips pry open tightly closed conifer cones to get at the seeds. They can breed whenever they find a big cone crop, even in winter, making them one of the few North American birds that might nest in January.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Rocky Mountain National Park", "Maine Coast Heritage Trust"]
     },
     {
@@ -1499,7 +1499,7 @@
       "id": "1994",
       "commonName": "Bullock's Oriole",
       "scientificName": "Icterus bullockii",
-      "description": "These flame-orange acrobats dangle upside down from branches as they forage and weave their hanging nests. Both males and females sing—the male more sweetly, the female often more prolifically.",
+      "description": "These flame-orange acrobats dangle upside down from branches as they forage and weave their hanging nests. Both males and females sing—males more sweetly, though females often sing more.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Oriole Hybridization Studies", "William Swainson 1827 Species Descriptions"]
     },
     {
@@ -1828,7 +1828,7 @@
       "id": "2082",
       "commonName": "Franklin's Gull",
       "scientificName": "Leucophaeus pipixcan",
-      "description": "These 'prairie gulls' breed mainly in inland freshwater marshes rather than on the coast. They're famous for following farm equipment to catch insects stirred up by plowing, and migrate over 5,000 miles to South America.",
+      "description": "These 'prairie gulls' breed mainly in inland freshwater marshes, unusual for gulls. They follow plows to catch stirred-up insects, and migrate over 5,000 miles to the Pacific coast of South America.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Prairie Gull Studies", "Agricultural Bird Benefits"]
     },
     {
@@ -2115,7 +2115,7 @@
       "id": "1400",
       "commonName": "Swainson's Hawk",
       "scientificName": "Buteo swainsoni",
-      "description": "These hawks migrate over 6,000 miles to Argentina, some in just six weeks, in flocks that can include thousands. They follow farm equipment to catch insects and eat vast numbers of grasshoppers and crickets.",
+      "description": "These hawks migrate over 6,000 miles to Argentina, some in just six weeks, in flocks called 'kettles' that can include thousands. They follow farm equipment to catch insects and eat vast numbers of grasshoppers and crickets.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Raptor Migration Studies", "Agricultural Bird Benefits"]
     },
     {
