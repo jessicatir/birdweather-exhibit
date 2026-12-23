@@ -123,7 +123,7 @@
       "id": "1",
       "commonName": "House Sparrow",
       "scientificName": "Passer domesticus",
-      "description": "These birds take dust baths, throwing soil over their feathers like a water bath. Males with bigger black throat patches are older and more dominant, and can avoid fights just by showing off their status.",
+      "description": "House Sparrows take dust baths, flinging soil over their feathers just as if they were splashing in water. Watch for them wriggling in dry, bare patches of ground on a warm day.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -376,7 +376,7 @@
       "id": "2435",
       "commonName": "Black-headed Grosbeak",
       "scientificName": "Pheucticus melanocephalus",
-      "description": "Showy males share equally in incubating eggs and feeding young. They're one of the few birds that can safely eat toxic monarch butterflies, feeding on them in roughly 8-day cycles to let the poisons clear.",
+      "description": "Showy males share egg-sitting and feeding the young with females. In winter in Mexico, they are one of the few birds that can eat poisonous monarch butterflies.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -464,7 +464,7 @@
       "id": "1479",
       "commonName": "Swainson's Thrush",
       "scientificName": "Catharus ustulatus",
-      "description": "Their haunting, upward-spiraling flute songs can seem to come from several directions at once. They often line their nests with horsehair fungus, which has natural antibiotic properties that help protect their young.",
+      "description": "Their haunting, upward-spiraling, flute-like songs can seem to come from several directions at once. They often line their nests with thread-like strands of horsehair fungus, which are strong and shed water.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "Smithsonian's National Zoo and Conservation Biology Institute"
@@ -474,7 +474,7 @@
       "id": "869",
       "commonName": "Northern Saw-whet Owl",
       "scientificName": "Aegolius acadicus",
-      "description": "These robin-sized owls are fierce hunters of mice, usually eating an adult mouse over two meals. They can cross the Great Lakes, and some have even landed on fishing boats 70 miles out in the Atlantic.",
+      "description": "These robin-sized owls usually eat an adult mouse over two meals. Migrating saw-whets can cross the Great Lakes, and one even landed on a fishing boat 70 miles out in the Atlantic.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -573,7 +573,7 @@
       "id": "230",
       "commonName": "Rufous Hummingbird",
       "scientificName": "Selasphorus rufus",
-      "description": "Considered the most aggressive hummingbird, they chase away birds many times their size, even hawks and eagles. They migrate up to 4,000 miles between Alaska and Mexico, one of the longest migrations for their size.",
+      "description": "Rufous Hummingbirds fiercely guard flowers and feeders, even against larger birds. They migrate nearly 4,000 miles between Alaska and Mexico, one of the longest journeys of any bird for its size.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -584,7 +584,7 @@
       "id": "161",
       "commonName": "Golden-crowned Sparrow",
       "scientificName": "Zonotrichia atricapilla",
-      "description": "Their melancholy three-note song sounds like 'oh-dear-me' or 'I'm-so-tired,' earning them the folk name 'weary bird.' They breed in remote parts of Alaska and western Canada.",
+      "description": "Their sad three-note song sounds like 'oh-dear-me' or 'I'm so tired.' Gold miners in the Yukon and Alaska heard it so often that they nicknamed the bird 'Weary Willie.'",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -606,7 +606,7 @@
       "id": "568",
       "commonName": "Western Meadowlark",
       "scientificName": "Sturnella neglecta",
-      "description": "Their flute-like songs can carry over a mile across open grasslands, and each male knows 8-12 song types. Despite the name, they're not larks but members of the blackbird family.",
+      "description": "Each male sings anywhere from three to a dozen different songs, repeating one for a while before switching to the next. Despite the name, meadowlarks aren't larks at all. They belong to the blackbird family.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -617,7 +617,7 @@
       "id": "1011",
       "commonName": "Glaucous-winged Gull",
       "scientificName": "Larus glaucescens",
-      "description": "The most common large gull on the Pacific Northwest coast, they've mastered stealing french fries at fast-food restaurants. They also drop shellfish from great heights onto rocks to crack them open.",
+      "description": "This is the gull you'll see most often around Puget Sound. To crack a clam, oyster or crab, it flies up high and drops the shell onto rocks or pavement to break it open.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -628,7 +628,7 @@
       "id": "991",
       "commonName": "Varied Thrush",
       "scientificName": "Ixoreus naevius",
-      "description": "These orange-and-black thrushes sing haunting single-note songs that echo through misty Pacific Northwest forests. Some winters they turn up in backyards across the continent, from Texas to Nova Scotia.",
+      "description": "Their song is a slow series of long, buzzy whistles, each on a different pitch, drifting through damp Northwest forests. Each fall and winter a few wander far east, some reaching New England.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -672,7 +672,7 @@
       "id": "1803",
       "commonName": "Brewer's Blackbird",
       "scientificName": "Euphagus cyanocephalus",
-      "description": "These blackbirds thrive in parking lots and at fast-food restaurants, waiting patiently for dropped food. Some even use cars as nutcrackers, placing nuts behind tires and waiting for the cars to drive over them.",
+      "description": "Brewer's Blackbirds feel right at home around people. Look for them strutting across city parking lots and suburban lawns, and following farm machinery to snap up the insects it turns up.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -694,7 +694,7 @@
       "id": "91",
       "commonName": "Pileated Woodpecker",
       "scientificName": "Dryocopus pileatus",
-      "description": "North America's largest woodpecker chisels rectangular holes in trees hunting carpenter ants. Its head takes 1,200-1,500 Gs with each strike, and its flaming red crest inspired Woody Woodpecker.",
+      "description": "North America's largest woodpecker is about the size of a crow. It chisels big rectangular holes in trees to reach carpenter ants, which can make up as much as 60 percent of its diet.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -760,7 +760,7 @@
       "id": "375",
       "commonName": "Osprey",
       "scientificName": "Pandion haliaetus",
-      "description": "Ospreys have reversible outer toes, nostrils that close underwater, and grippy foot scales for catching slippery fish. They plunge feet-first from up to 130 feet and catch fish about 70% of the time.",
+      "description": "Ospreys are built for fishing. Their outer toes swing backward, their nostrils close underwater, and spiny scales grip slippery fish. They spot prey from up to 130 feet up, then dive feet-first.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -771,7 +771,7 @@
       "id": "2963",
       "commonName": "Hutton's Vireo",
       "scientificName": "Vireo huttoni",
-      "description": "Easily confused with Ruby-crowned Kinglets, they move more deliberately and don't flick their wings. Year-round residents of Pacific coast oak woodlands, they're one of the few vireos that don't migrate.",
+      "description": "Hutton's Vireos look surprisingly like Ruby-crowned Kinglets and even twitch their wings the same way when excited. Unlike most vireos, they stay put all year, favoring woods with oaks.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -782,7 +782,7 @@
       "id": "528",
       "commonName": "Green-winged Teal",
       "scientificName": "Anas crecca",
-      "description": "North America's smallest dabbling duck is also among the fastest-flying waterfowl, reaching up to 50 mph. They can take off almost straight up from the water, and flocks wheel and turn in perfect sync.",
+      "description": "North America's smallest dabbling duck is often seen in small, quick flocks that twist and turn in perfect unison. Because they're so small, they look even faster in the air than they are.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -815,7 +815,7 @@
       "id": "377",
       "commonName": "Bald Eagle",
       "scientificName": "Haliaeetus leucocephalus",
-      "description": "One of conservation's greatest success stories: from just 417 breeding pairs in 1963 to over 70,000 today after DDT was banned. Their record nest was 9.5 feet wide, 20 feet deep, and weighed over 2 tons.",
+      "description": "In 1963 only 417 Bald Eagle nesting pairs were known in the lower 48 states. Once DDT was banned and the eagles were protected, they came soaring back. A 2020 count found more than 71,000 nesting pairs.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -837,7 +837,7 @@
       "id": "28",
       "commonName": "Townsend's Solitaire",
       "scientificName": "Myadestes townsendi",
-      "description": "These gray thrushes sing flute-like songs with over 100 phrases that can go on for minutes without repeating. In winter they eat mostly fruit, fiercely defending juniper trees and other berry plants.",
+      "description": "In winter, each solitaire claims a patch of juniper berries and defends it, sometimes in fierce fights. Birds that hold big, berry-rich territories are more likely to survive until spring.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -881,7 +881,7 @@
       "id": "2543",
       "commonName": "Vesper Sparrow",
       "scientificName": "Pooecetes gramineus",
-      "description": "Named for singing most in the evening around vespers (evening prayers), when their sweet songs ring across open fields. White outer tail feathers flash when they fly.",
+      "description": "The name 'vesper,' meaning evening prayers, was made popular by naturalist John Burroughs, who felt this sparrow sang sweetest at dusk. In fact it sings at all hours of the day.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -892,7 +892,7 @@
       "id": "1511",
       "commonName": "Vaux's Swift",
       "scientificName": "Chaetura vauxi",
-      "description": "These swifts eat, drink, mate, and even sleep on the wing, landing only to roost and nest. At dusk, thousands spiral down into large chimneys together, forming a living tornado visible from miles away.",
+      "description": "At dusk during migration, thousands of Vaux's Swifts spiral down into a single chimney in a swirling rush. Inside, they cling to the bricks all night, packed together for warmth.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -903,7 +903,7 @@
       "id": "965",
       "commonName": "Western Bluebird",
       "scientificName": "Sialia mexicana",
-      "description": "Young males often stay to help their parents raise new nestlings, bringing food and defending the territory. Nest box programs helped these bluebirds recover after competing with House Sparrows and starlings for nest cavities.",
+      "description": "Some young Western Bluebirds, nearly all of them males, help their parents raise the next brood. A son who hasn't found a mate of his own may bring food to his younger brothers and sisters instead.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -925,7 +925,7 @@
       "id": "87",
       "commonName": "Greater White-fronted Goose",
       "scientificName": "Anser albifrons",
-      "description": "The black bars across their bellies are unique to each bird, like fingerprints. Their high-pitched calls sound like laughter, earning them the nickname 'laughing geese.'",
+      "description": "Hunters call these geese 'specklebellies' for the black bars and blotches across their bellies. The pattern varies from bird to bird. Young geese have plain bellies until they grow up.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -936,7 +936,7 @@
       "id": "168",
       "commonName": "White-breasted Nuthatch",
       "scientificName": "Sitta carolinensis",
-      "description": "These nuthatches regularly walk headfirst down tree trunks. They wedge nuts into bark and hammer them open, and their nasal 'yank-yank-yank' calls sound like tiny horns honking.",
+      "description": "White-breasted Nuthatches often creep headfirst down tree trunks. They wedge nuts into bark and hammer them open. Listen for their nasal 'yank-yank' calls, like tiny horns honking.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -947,7 +947,7 @@
       "id": "2695",
       "commonName": "Broad-tailed Hummingbird",
       "scientificName": "Selasphorus platycercus",
-      "description": "Their wings make a metallic trill that can be heard from over 100 yards away. In courtship, males dive from 40-50 feet while their tail feathers make loud popping sounds.",
+      "description": "Male Broad-tailed Hummingbirds make a shrill, metallic trill with their wing feathers. To court a female, a male climbs as high as 100 feet and dives. At the bottom he flares his tail, which makes a sharp buzz.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -969,7 +969,7 @@
       "id": "50",
       "commonName": "Barred Owl",
       "scientificName": "Strix varia",
-      "description": "Famous for a hooting call that sounds like 'Who cooks for you? Who cooks for you-all?', they're one of the few owls that regularly call during the day, especially when it's cloudy.",
+      "description": "Listen for a hooting 'Who cooks for you? Who cooks for you-all?' Barred Owls hunt mostly at night, but they sometimes call and hunt in the daytime too.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1002,7 +1002,7 @@
       "id": "179",
       "commonName": "Cassin's Finch",
       "scientificName": "Haemorhous cassinii",
-      "description": "Nomadic mountain finches that follow conifer seed crops, appearing in large numbers one year and vanishing the next. Their warbling songs can last up to 30 seconds and include imitations of other birds.",
+      "description": "Male Cassin's Finches weave imitations of other birds into their warbling songs. Some sing long songs made almost entirely of borrowed sounds.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1013,7 +1013,7 @@
       "id": "456",
       "commonName": "Sandhill Crane",
       "scientificName": "Antigone canadensis",
-      "description": "Their fossil record goes back 2.5 million years, and their trumpeting calls carry over two miles. Pairs mate for life and dance year-round, leaping, bowing, and tossing sticks and grass into the air.",
+      "description": "Sandhill Cranes dance all year long, not only during courtship. They run and leap high into the air, and mates call together in long, coordinated duets.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1024,7 +1024,7 @@
       "id": "672",
       "commonName": "Horned Lark",
       "scientificName": "Eremophila alpestris",
-      "description": "Found across North America, Europe, Asia, and even North Africa, these larks walk rather than hop. The male's black 'horns' are really feathers he can raise or lower depending on his mood.",
+      "description": "Look for Horned Larks on bare fields. Unlike most songbirds, they walk or run instead of hopping. The male's black 'horns' are just small tufts of feathers.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1090,7 +1090,7 @@
       "id": "805",
       "commonName": "Wrentit",
       "scientificName": "Chamaea fasciata",
-      "description": "North America's most sedentary birds, rarely traveling more than 1,300 feet from where they hatched. Their song sounds like a ping-pong ball bouncing on a table, speeding up as it settles.",
+      "description": "The Wrentit may be North America's most stay-at-home bird. Young birds settle on average only about 1,300 feet from where they hatched. The song sounds like a ping-pong ball bouncing to a stop.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "WildCare Bay Area",
@@ -1101,14 +1101,14 @@
       "id": "1063",
       "commonName": "Say's Phoebe",
       "scientificName": "Sayornis saya",
-      "description": "The northernmost-breeding flycatcher in the world, reaching the Arctic tundra. They nest in unusual places, including mailboxes, machinery, and even on the Alaska pipeline.",
+      "description": "Say's Phoebes breed farther north than any other flycatcher, reaching arctic Alaska. They will nest almost anywhere with a roof overhead, from bridges and old buildings to mailboxes and machinery.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Oregon Department of Fish & Wildlife", "NestWatch"]
     },
     {
       "id": "530",
       "commonName": "Caspian Tern",
       "scientificName": "Hydroprogne caspia",
-      "description": "The world's largest terns, with brilliant red 'fish-knife' bills. Parents keep feeding their young for months after they fledge, even following them to wintering grounds while they master fishing.",
+      "description": "The world's largest tern carries a brilliant red bill. Young terns follow a parent south in fall. The adult keeps feeding them on the wintering grounds, up to seven months after they leave the nest.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Wyoming Game and Fish Department", "BirdWeb"]
     },
     {
@@ -1136,7 +1136,7 @@
       "id": "624",
       "commonName": "Mountain Bluebird",
       "scientificName": "Sialia currucoides",
-      "description": "They hover in mid-air like kestrels before diving to snatch insects. Females choose mates based on the nesting cavity offered, ignoring the male's singing, flying, and good looks.",
+      "description": "When courting, a male Mountain Bluebird shows a female a nest hole, singing and flying between her and the entrance. It is the female who decides whether to accept it, and she builds the nest herself.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Texas Parks and Wildlife Department", "Audubon Field Guide"]
     },
     {
@@ -1150,7 +1150,7 @@
       "id": "169",
       "commonName": "Herring Gull",
       "scientificName": "Larus argentatus",
-      "description": "Special salt glands above their eyes let them drink seawater, getting rid of the extra salt through their nostrils. Parents feed their chicks day and night for up to 12 weeks.",
+      "description": "Herring Gulls can drink seawater. Special glands above their eyes remove the extra salt, which would dehydrate most animals, including us.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "BBC Future", "Royal Society Publishing"]
     },
     {
@@ -1178,7 +1178,7 @@
       "id": "611",
       "commonName": "Ring-billed Gull",
       "scientificName": "Larus delawarensis",
-      "description": "Ring-billed Gulls have built-in magnetic compasses: chicks just two days old already prefer the magnetic bearings that would guide their fall migration. Most return to breed where they hatched.",
+      "description": "Ring-billed Gulls seem to be born with a compass. Chicks just two days old already prefer the magnetic bearings that would point them along their fall migration route.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Save Coastal Wildlife", "Boston Harbor Islands"]
     },
     {
@@ -1206,7 +1206,7 @@
       "id": "355",
       "commonName": "Tundra Swan",
       "scientificName": "Cygnus columbianus",
-      "description": "Meriwether Lewis named them 'whistling swans' during the Lewis and Clark expedition. Pairs bond for life by age 2-3 and feed and roost together year-round.",
+      "description": "Meriwether Lewis gave them the name 'whistling swan' during the Lewis and Clark expedition. Pairs mate for life. Their young stay with them until they are about two years old.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Lewis and Clark Expedition Records", "Arctic Wildlife Research"]
     },
     {
@@ -1241,7 +1241,7 @@
       "id": "626",
       "commonName": "Trumpeter Swan",
       "scientificName": "Cygnus buccinator",
-      "description": "North America's heaviest flying birds, males average over 26 pounds. To take off they need a 100-meter runway of open water, running across the surface with sounds like galloping horses.",
+      "description": "Trumpeter Swans are North America's heaviest flying birds. Males average over 26 pounds. Getting airborne takes a long, heavy run across about 100 yards of open water.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Trumpeter Swan Society", "Waterfowl Conservation Research"]
     },
     {
@@ -1255,7 +1255,7 @@
       "id": "550",
       "commonName": "Merlin",
       "scientificName": "Falco columbarius",
-      "description": "Merlins were favored by medieval noblewomen, including Catherine the Great and Mary Queen of Scots, for hunting. Pairs have been seen hunting together: one flushes a flock of waxwings while the other swoops in.",
+      "description": "Noblewomen in Europe, including Mary Queen of Scots, flew Merlins at larks. Pairs sometimes hunt as a team: one flushes a flock of waxwings from below, and its mate swoops in to take advantage of the confusion.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Medieval Falconry Records", "Urban Raptor Studies"]
     },
     {
@@ -1276,7 +1276,7 @@
       "id": "242",
       "commonName": "Barn Owl",
       "scientificName": "Tyto alba",
-      "description": "Barn Owls have the best hearing of any animal ever tested, catching mice in complete darkness by sound alone, even under a foot of snow. Their heart-shaped faces work like satellite dishes, funneling sound to their ears.",
+      "description": "Barn Owls can catch mice in complete darkness by sound alone, even when the prey is hidden under snow. Their heart-shaped faces work like satellite dishes, funneling sound to their ears.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Barn Owl Trust", "2024 Taxonomic Revision Studies"]
     },
     {
@@ -1310,7 +1310,7 @@
       "id": "142",
       "commonName": "Bohemian Waxwing",
       "scientificName": "Bombycilla garrulus",
-      "description": "Flocks of these nomads can appear in the desert, find a lone berry bush, strip it in minutes and vanish. One bird banded in British Columbia turned up 13 months later in South Dakota.",
+      "description": "These nomads roam in flocks of 50 to 300 or more, dropping in on fruiting trees and shrubs at unpredictable places and times. One banded in British Columbia turned up 13 months later in South Dakota.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Waxwing Movement Studies", "Carotenoid Pigment Research"]
     },
     {
@@ -1331,14 +1331,14 @@
       "id": "1786",
       "commonName": "Dusky Flycatcher",
       "scientificName": "Empidonax oberholseri",
-      "description": "These little flycatchers are a true birder's puzzle: they look and sound almost exactly like Hammond's Flycatcher. Listen for their short, sharp 'wit' call as they hunt insects close to the vegetation.",
+      "description": "Even expert birders struggle to tell this little gray flycatcher from its close relatives by sight. Listen instead for its soft, dry 'whit' call, given often as it hunts insects low in the vegetation.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Empidonax Identification Studies", "Flycatcher Longevity Research"]
     },
     {
       "id": "389",
       "commonName": "Ruby-throated Hummingbird",
       "scientificName": "Archilochus colubris",
-      "description": "Ruby-throats beat their wings about 53 times per second and fly solo across the 500-mile Gulf of Mexico. Their legs are so short they can't walk or hop—the best they can do is shuffle along a perch.",
+      "description": "Ruby-throats beat their wings about 53 times a second. On migration, some fly nonstop across the Gulf of Mexico, while others take the long way around the coast.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Hummingbird Migration Studies", "Gulf of Mexico Crossing Research"]
     },
     {
@@ -1380,7 +1380,7 @@
       "id": "1039",
       "commonName": "Northern Pintail",
       "scientificName": "Anas acuta",
-      "description": "Nicknamed 'greyhounds of the air,' pintails migrate at night at around 48 miles per hour, and the longest nonstop flight on record is 1,800 miles. They start nesting as soon as the ice begins to thaw.",
+      "description": "Nicknamed 'greyhounds of the air' for their fast, graceful flight, pintails migrate at night at around 48 miles per hour. Females nest very early, sometimes before the ice has melted.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Waterfowl Migration Studies", "Duck Longevity Research"]
     },
     {
@@ -1415,21 +1415,21 @@
       "id": "652",
       "commonName": "Spotted Sandpiper",
       "scientificName": "Actitis macularius",
-      "description": "Here the roles are reversed: females mate with up to four males, and each male cares for his own clutch of eggs. Their constant teetering earned nicknames like teeter-peep, jerk bird and tip-tail.",
+      "description": "Spotted Sandpipers flip the usual roles. A female may mate with several males, and each male incubates the eggs and raises the young. Their constant teetering earned them the nickname teeter-peep.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Polyandry Research Studies", "Shorebird Behavioral Research"]
     },
     {
       "id": "1698",
       "commonName": "Sooty Grouse",
       "scientificName": "Dendragapus fuliginosus",
-      "description": "Most birds have 10 tail feathers, but Sooty Grouse can have 15 to 22. Courting males show off bright orange eye combs and yellow-orange neck air sacs, and their deep hoots are maddeningly hard to locate.",
+      "description": "Courting males hoot deeply from high in the conifers. As they call, they puff out yellow neck air sacs ringed in white and flash yellow combs over their eyes.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Grouse Species Comparison Studies", "Mountain Forest Bird Research"]
     },
     {
       "id": "484",
       "commonName": "MacGillivray's Warbler",
       "scientificName": "Geothlypis tolmiei",
-      "description": "Males wear a sooty gray hood with white crescents above and below the eye. These skulkers hide in dense undergrowth, so they're much more easily heard than seen. They nest from near sea level up to 10,000 feet.",
+      "description": "Males wear a gray hood with bold white crescents above and below the eye. These skulkers stay low in dense, shady thickets, so listen for their hurried song and hard chip note.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Audubon Naming History", "Warbler Hybridization Studies"]
     },
     {
@@ -1443,7 +1443,7 @@
       "id": "1787",
       "commonName": "Cordilleran Flycatcher",
       "scientificName": "Empidonax occidentalis",
-      "description": "These flycatchers love the mountain forests, damp woods and shady canyons of western North America. Researchers have helped them with artificial nesting platforms where natural nest sites are scarce.",
+      "description": "These little flycatchers nest in the forests of the western mountains, usually close to running water.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Empidonax Taxonomy Research", "Artificial Nesting Platform Studies"]
     },
     {
@@ -1471,7 +1471,7 @@
       "id": "2401",
       "commonName": "Cliff Swallow",
       "scientificName": "Petrochelidon pyrrhonota",
-      "description": "Cliff Swallows build gourd-shaped mud nests under overhangs, and some western colonies reach 3,700 nests in one spot. A swallow that's having trouble finding food will follow a successful neighbor.",
+      "description": "Cliff Swallows build gourd-shaped mud nests packed side by side. Colonies of a few hundred nests are common, and one site in Nebraska held 3,700.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Cliff Swallow Colony Studies", "Avian Brood Parasitism Research"]
     },
     {
@@ -1485,7 +1485,7 @@
       "id": "323",
       "commonName": "Common Yellowthroat",
       "scientificName": "Geothlypis trichas",
-      "description": "These masked birds were among the first New World birds described by science, from a Maryland specimen in 1766. Listen in tangled plants for their 'witchety-witchety-witchety' song and husky 'chuck' call.",
+      "description": "Males wear a black mask like a little bandit. Listen in tangled, marshy plants for their 'witchety-witchety-witchety' song and husky 'chuck' call.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Linnaeus 1766 Species Descriptions", "Yellowthroat Mating Behavior Studies"]
     },
     {
@@ -1520,7 +1520,7 @@
       "id": "2045",
       "commonName": "California Gull",
       "scientificName": "Larus californicus",
-      "description": "In 1848 these gulls feasted on the Mormon crickets devouring settlers' crops in Utah, earning a golden statue in Salt Lake City. Young gulls practice catching by dropping sticks and swooping to grab them midair.",
+      "description": "In 1848, flocks of these gulls feasted on the 'Mormon crickets' eating Utah settlers' crops. The settlers never forgot it. Today a monument topped with gilded gulls stands in Salt Lake City.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Mormon Cricket Historical Accounts", "Gull Behavioral Studies"]
     },
     {
@@ -1534,42 +1534,42 @@
       "id": "109",
       "commonName": "Red-eyed Vireo",
       "scientificName": "Vireo olivaceus",
-      "description": "Males can sing up to 20,000 songs a day in breeding season, earning the nickname 'preacher bird.' Their deep cup nests hang like hammocks between forked branches, often decorated with spider webs and lichens.",
+      "description": "Red-eyed Vireos sing all day long, which earned them the nickname 'preacher bird.' One male was counted singing more than 22,000 songs in a single day.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Vireo Song Studies", "Neotropical Migration Research"]
     },
     {
       "id": "1580",
       "commonName": "Northern Harrier",
       "scientificName": "Circus hudsonius",
-      "description": "Unusual among raptors, these marsh hawks nest on the ground. In courtship, males pass prey to females in midair. Females are larger and brown, males smaller and gray, and each hunts different-sized prey.",
+      "description": "Unusual among hawks, Northern Harriers nest on the ground in marshes and fields. In courtship, the male passes food to the female in midair. Males are gray, and the larger females are brown.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Raptor Polygamy Studies", "Northern Harrier Behavioral Research"]
     },
     {
       "id": "2694",
       "commonName": "Calliope Hummingbird",
       "scientificName": "Selasphorus calliope",
-      "description": "North America's smallest breeding bird weighs less than a penny. They breed in mountain meadows up to 11,000 feet and survive cold nights by entering torpor to save energy.",
+      "description": "This is the smallest bird that nests in the United States and Canada, weighing about as much as a penny. It breeds in mountain meadows as high as 11,000 feet.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Hummingbird Migration Studies", "High-altitude Bird Adaptations"]
     },
     {
       "id": "2944",
       "commonName": "Western Kingbird",
       "scientificName": "Tyrannus verticalis",
-      "description": "These bold flycatchers attack much larger birds—even hawks, ravens and Great Blue Herons—that come too close to their nests. They often build on power lines, fence posts and building ledges.",
+      "description": "These bold flycatchers chase hawks and ravens much bigger than themselves away from their nests. They often build where wires meet utility poles, even along busy streets.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Flycatcher Territorial Behavior", "Western Bird Migration Patterns"]
     },
     {
       "id": "771",
       "commonName": "Brewer's Sparrow",
       "scientificName": "Spizella breweri",
-      "description": "These sagebrush specialists need dense stands of big sagebrush to nest and feed. Males sing long, complex songs lasting up to 7 minutes, with patterns that vary from place to place like regional dialects.",
+      "description": "These little sagebrush sparrows depend on sagebrush to nest. In spring, males sing a long, rich, trilling song that can last 15 seconds. Once paired, they switch to a short song.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sagebrush Ecosystem Studies", "Sparrow Song Analysis Research"]
     },
     {
       "id": "1120",
       "commonName": "Dunlin",
       "scientificName": "Calidris alpina",
-      "description": "Dunlin can fly nonstop for over 3,000 miles, fueled by fat that can make up 60% of their body weight. Thousands wheel and turn together as one, flashing white bellies and dark backs.",
+      "description": "Watch a winter flock of Dunlin turn in the air. A move started by one bird ripples through the flock in a wave, and thousands of birds flash white bellies, then dark backs, as one.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Dunlin Flock Behavior Research"]
     },
     {
@@ -1583,21 +1583,21 @@
       "id": "204",
       "commonName": "Long-eared Owl",
       "scientificName": "Asio otus",
-      "description": "To hide by day, these owls compress their bodies and raise their ear tufts to look like broken branches. In winter they may roost in groups of up to 100, and they fly so quietly they make no sound.",
+      "description": "To hide by day, these owls raise their ear tufts and sit still, looking like broken branches. In winter they often roost together, usually a handful of birds but sometimes up to 100.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Owl Roosting Studies", "Nocturnal Predator Research"]
     },
     {
       "id": "2331",
       "commonName": "Mountain Quail",
       "scientificName": "Oreortyx pictus",
-      "description": "North America's largest quail migrate on foot, walking up and down mountainsides with the seasons—some travel over 20 miles. When threatened, they'd rather run than fly, vanishing into dense brush.",
+      "description": "North America's largest quail migrates on foot. Each fall, they walk down the mountainsides to lower, snow-free slopes for winter, then walk back up in spring.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Mountain Quail Migration Studies", "High-elevation Bird Research"]
     },
     {
       "id": "522",
       "commonName": "Pine Grosbeak",
       "scientificName": "Pinicola enucleator",
-      "description": "These big finches are so tame they often let people get within arm's reach as they feed. Males are rosy red and females golden yellow, and young males can take up to three years to get their adult colors.",
+      "description": "These big, slow-moving finches are often so tame that they let people walk right up while they feed. Males are rosy red. Females are gray with golden-yellow heads.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Finch Irruption Studies", "Boreal Forest Bird Research"]
     },
     {
@@ -1611,21 +1611,21 @@
       "id": "701",
       "commonName": "Northern Waterthrush",
       "scientificName": "Parkesia noveboracensis",
-      "description": "These warblers walk the ground bobbing their tails almost nonstop as they forage. They wade in shallow water like tiny herons, and their loud, ringing songs can carry over half a mile through forest.",
+      "description": "These warblers walk the ground, bobbing their tails almost nonstop. They wade into shallow water like tiny herons to catch insects. Listen for their loud, ringing song along wooded swamps.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Warbler Migration Studies", "Aquatic Foraging Research"]
     },
     {
       "id": "1095",
       "commonName": "Canyon Wren",
       "scientificName": "Catherpes mexicanus",
-      "description": "Flattened skulls and flexible bodies let these wrens squeeze into narrow rock cracks. Their song, a series of falling notes, echoes hauntingly off canyon walls and can be heard over a mile away.",
+      "description": "A slightly flattened skull lets this wren reach deep into narrow rock cracks for spiders and insects. Its song, a cascade of falling notes, echoes off canyon walls.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Desert Bird Adaptations", "Canyon Ecosystem Studies"]
     },
     {
       "id": "2061",
       "commonName": "Nashville Warbler",
       "scientificName": "Leiothlypis ruficapilla",
-      "description": "These warblers live as two separate populations: eastern birds migrate through the Gulf of Mexico, western birds down the Pacific coast. They hide their nests on the forest floor under dense plants.",
+      "description": "Nashville Warblers live as two separate populations, one in the East and one in the West, including Washington. Both spend the winter in Mexico. They hide their nests on the ground under dense plants.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Warbler Population Studies", "Forest Succession Research"]
     },
     {
@@ -1646,14 +1646,14 @@
       "id": "1189",
       "commonName": "Gray Flycatcher",
       "scientificName": "Empidonax wrightii",
-      "description": "Unlike its look-alike relatives, this flycatcher pumps its tail downward, not upward, so you can identify it even when it's silent. It's closely tied to tall, dense sagebrush for nesting and feeding.",
+      "description": "Unlike its look-alike relatives, this flycatcher dips its tail gently downward instead of flicking it up. That lets you identify it even when it's silent. Look for it in sagebrush and juniper.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Empidonax Identification Studies", "Sagebrush Ecosystem Research"]
     },
     {
       "id": "981",
       "commonName": "Costa's Hummingbird",
       "scientificName": "Calypte costae",
-      "description": "These hummingbirds live where temperatures regularly top 110°F, surviving by entering torpor in the hottest part of the day. Courting males climb high, then dive at tremendous speed, whistling with their tails.",
+      "description": "To impress a female, a male Costa's climbs high, then dives past her in a long swoop. The loud whistle you hear comes from his fluttering tail feathers, and he twists his tail to aim it at her.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Desert Hummingbird Studies", "Arid Environment Adaptations"]
     },
     {
@@ -1667,14 +1667,14 @@
       "id": "1914",
       "commonName": "Pinyon Jay",
       "scientificName": "Gymnorhinus cyanocephalus",
-      "description": "These social jays live in flocks that can number in the hundreds. They bury pine nuts and can find them months later, even under snow, and sentries watch for predators while the flock feeds.",
+      "description": "Pinyon Jays live in big flocks, sometimes hundreds strong. While the flock feeds, sentries watch for danger. They bury pine seeds and can find them months later, even under snow.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Corvid Social Behavior", "Seed Caching Studies"]
     },
     {
       "id": "2378",
       "commonName": "Band-tailed Pigeon",
       "scientificName": "Patagioenas fasciata",
-      "description": "North America's only native pigeon is a close relative of the extinct Passenger Pigeon. These powerful fliers can top 50 mph, and they visit salt licks and mineral springs for the minerals they need.",
+      "description": "This is North America's largest native pigeon. DNA shows it is the closest living relative of the extinct Passenger Pigeon.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Pigeon Migration Studies", "Forest Bird Research"]
     },
     {
@@ -1688,7 +1688,7 @@
       "id": "2711",
       "commonName": "Blackpoll Warbler",
       "scientificName": "Setophaga striata",
-      "description": "These warblers fly nonstop over the Atlantic from eastern North America to South America—up to 2,300 miles and 72-88 hours without a break. Before leaving, they can nearly double their body weight.",
+      "description": "Each fall these tiny warblers fly nonstop over the Atlantic Ocean from the Northeast to the Caribbean, about 1,400 to 1,700 miles in two to three days. To fuel up, they nearly double their weight.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Warbler Migration Studies", "Transoceanic Flight Research"]
     },
     {
@@ -1702,7 +1702,7 @@
       "id": "663",
       "commonName": "Lesser Yellowlegs",
       "scientificName": "Tringa flavipes",
-      "description": "Daintier than Greater Yellowlegs, with a straighter bill, these shorebirds pick at the water's surface rather than probing mud. Nervous and alert, they're often first to sound the alarm when predators approach.",
+      "description": "These slender shorebirds wade in very shallow water, picking at food on or just below the surface. Look for their bright yellow legs and straight, thin bill.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Boreal Forest Research"]
     },
     {
@@ -1716,7 +1716,7 @@
       "id": "766",
       "commonName": "Virginia Rail",
       "scientificName": "Rallus limicola",
-      "description": "Their narrow bodies let them slip through dense cattails like feathered mice, giving us the phrase 'thin as a rail.' More often heard than seen, they give a 'kid-dick' call like someone tapping on wood.",
+      "description": "Seen head-on, a Virginia Rail is very thin. This narrow body lets it slip through dense cattails like a feathered mouse. You are more likely to hear one than see it. Listen for its 'kid-ick, kid-ick' call.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Rail Behavior Studies", "Wetland Bird Research"]
     },
     {
@@ -1737,14 +1737,14 @@
       "id": "289",
       "commonName": "Lincoln's Sparrow",
       "scientificName": "Melospiza lincolnii",
-      "description": "These secretive sparrows are among the hardest North American sparrows to see, skulking in dense vegetation. When threatened they freeze motionless, their streaked feathers blending perfectly with dried grasses and sedges.",
+      "description": "Lincoln's Sparrows are shy, secretive birds. They creep along the ground in willow thickets and wet meadows, rarely leaving cover. In spring, a singing male may perch in the open and give a bubbly, wren-like trill.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sparrow Identification Studies", "Wetland Bird Research"]
     },
     {
       "id": "1572",
       "commonName": "American Dipper",
       "scientificName": "Cinclus mexicanus",
-      "description": "The only North American bird that can walk underwater, dippers use their wings to 'fly' beneath fast mountain streams hunting insects and small fish. Flaps close their nostrils underwater, and they bob constantly, giving them their name.",
+      "description": "The American Dipper is North America's only truly aquatic songbird. It walks along the bottom of fast, cold streams and uses its wings to 'fly' underwater, hunting insect larvae under the stones.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Aquatic Bird Adaptations", "Mountain Stream Ecology"]
     },
     {
@@ -1786,14 +1786,14 @@
       "id": "2972",
       "commonName": "Yellow-headed Blackbird",
       "scientificName": "Xanthocephalus xanthocephalus",
-      "description": "Dominant males may hold territories with up to 15 females, while other males may not breed at all. These fierce defenders will attack much larger birds, even hawks and herons, that come too close to their cattail marsh colonies.",
+      "description": "A male Yellow-headed Blackbird may have up to eight females nesting in his patch of cattail marsh. That means some males, often the younger ones, get no mate at all.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Blackbird Polygamy Studies", "Marsh Bird Behavior"]
     },
     {
       "id": "1030",
       "commonName": "Veery",
       "scientificName": "Catharus fuscescens",
-      "description": "Veeries sing one of the most beautiful songs in North American forests, a downward-spiraling, flute-like melody that seems to echo through the woods even from a single bird. They winter in the Amazon basin, over 5,000 miles away.",
+      "description": "Veeries sing one of the loveliest songs in our forests: a flute-like melody that spirals downward. Each fall they fly to South America, where they spend the winter in the Amazon basin of Brazil.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Thrush Song Studies", "Neotropical Migrant Research"]
     },
     {
@@ -1821,7 +1821,7 @@
       "id": "2050",
       "commonName": "Western Gull",
       "scientificName": "Larus occidentalis",
-      "description": "Among North America's most aggressive gulls, they can kill and eat other seabirds, even young pelicans. They drop shellfish from great heights onto rocks to crack them open, and can recognize individual humans who threaten their colonies.",
+      "description": "Western Gulls are bold hunters that eat the eggs and chicks of other seabirds. To open a clam or crab, a gull flies up and drops it onto rocks to crack the shell.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Gull Intelligence Studies", "Coastal Predator Research"]
     },
     {
@@ -1835,42 +1835,42 @@
       "id": "2084",
       "commonName": "Gray-crowned Rosy-Finch",
       "scientificName": "Leucosticte tephrocotis",
-      "description": "Among North America's highest-breeding birds, they nest up to 14,000 feet in alpine areas where few other birds survive. Special throat pouches let them carry large loads of seeds back to their young.",
+      "description": "Gray-crowned Rosy-Finches may nest higher than any other North American bird, on cliffs among snowfields and glaciers. In summer they grow throat pouches to carry food back to their young.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "High-altitude Bird Studies", "Alpine Ecosystem Research"]
     },
     {
       "id": "77",
       "commonName": "Blue Jay",
       "scientificName": "Cyanocitta cristata",
-      "description": "Blue Jays can imitate hawk calls so accurately that they clear feeders of other birds. Each fall they cache thousands of acorns and remember where they buried them months later, helping oak forests regrow.",
+      "description": "Blue Jays bury thousands of acorns each fall. Many are never dug up again, and those forgotten acorns sprout. Scientists credit jays with helping oak forests spread north after the last Ice Age.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Corvid Intelligence Studies", "Acorn Dispersal Research"]
     },
     {
       "id": "1551",
       "commonName": "Lark Sparrow",
       "scientificName": "Chondestes grammacus",
-      "description": "Their striking black, white, and chestnut head markings make them one of North America's most easily identified sparrows. Courting birds put on elaborate displays, spreading their wings and fanning their tails.",
+      "description": "Look for the bold black, white and chestnut stripes on a Lark Sparrow's head. To court a female, the male struts on the ground with drooping wings and his tail fanned to flash its white corners.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sparrow Identification Studies", "Grassland Bird Conservation"]
     },
     {
       "id": "139",
       "commonName": "Loggerhead Shrike",
       "scientificName": "Lanius ludovicianus",
-      "description": "These 'butcher birds' are songbirds that hunt, impaling insects, small mammals, and birds on thorns and barbed wire to save for later. They're among the continent's fastest-declining songbirds, down over 75% since the 1960s.",
+      "description": "Called 'butcher birds,' Loggerhead Shrikes are songbirds that hunt. They impale insects, mice and small birds on thorns or barbed wire to eat later. Their numbers have fallen about 75% since 1966.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shrike Conservation Studies", "Predatory Songbird Research"]
     },
     {
       "id": "2729",
       "commonName": "Red-breasted Sapsucker",
       "scientificName": "Sphyrapicus ruber",
-      "description": "These woodpeckers drill neat rows of holes in tree bark to reach the sweet sap. Their sap wells are used by over 35 other bird species, many mammals, and countless insects, making them ecosystem engineers.",
+      "description": "Red-breasted Sapsuckers drill neat rows of holes in tree bark and lap up the sweet sap. Hummingbirds, kinglets and warblers visit these sap wells too, sipping sap and eating the insects trapped in it.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sapsucker Ecology Studies", "Forest Keystone Species Research"]
     },
     {
       "id": "790",
       "commonName": "Boreal Chickadee",
       "scientificName": "Poecile hudsonicus",
-      "description": "The only chickadees with brown caps, they survive boreal winters as cold as -40°F by entering controlled hypothermia at night. They cache thousands of food items and use excellent memory to find them months later.",
+      "description": "Boreal Chickadees live in northern spruce forests year-round. To get through long, freezing nights, they let their body temperature drop. This saves energy until morning, when they can feed again.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Boreal Forest Bird Studies", "Cold Adaptation Research"]
     },
     {
@@ -1884,7 +1884,7 @@
       "id": "1103",
       "commonName": "Black-backed Woodpecker",
       "scientificName": "Picoides arcticus",
-      "description": "Among the first birds to move into recently burned forests, they feast on beetle larvae in fire-killed trees. They're the only North American woodpecker with a solid black back, and their old nest holes shelter many other animals.",
+      "description": "Black-backed Woodpeckers flock to forests that have just burned. They feast on beetle larvae in the fire-killed trees. Their dark black backs help them blend in against the charred bark.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Fire Ecology Studies", "Woodpecker Behavior Research"]
     },
     {
@@ -1898,35 +1898,35 @@
       "id": "577",
       "commonName": "Nuttall's Woodpecker",
       "scientificName": "Dryobates nuttallii",
-      "description": "Found almost only in California oak woodlands, these woodpeckers are skilled at pulling acorn weevil larvae from infested acorns, helping oak trees. Listen for their distinctive rattling call echoing through oak groves.",
+      "description": "Nuttall's Woodpeckers live almost only in California, in oak woodlands and streamside trees. They don't eat acorns. They probe oak bark for beetle larvae, ants and other insects instead.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "California Oak Studies", "Woodpecker Ecology Research"]
     },
     {
       "id": "373",
       "commonName": "Yellow-breasted Chat",
       "scientificName": "Icteria virens",
-      "description": "North America's largest wood-warbler is so unusual that scientists debate whether it's a warbler at all. These vocal virtuosos whistle, chuck, and rattle, sometimes singing in flight displays with legs dangling as they flutter slowly.",
+      "description": "Yellow-breasted Chats were once called our largest warbler. In 2017 scientists gave them their own family. These loud singers whistle, chuck and rattle, sometimes fluttering slowly upward with legs dangling.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Warbler Taxonomy Studies", "Shrubland Bird Conservation"]
     },
     {
       "id": "1175",
       "commonName": "Ring-necked Duck",
       "scientificName": "Aythya collaris",
-      "description": "These ducks are misnamed: their 'ring' is around the bill, not the neck, so 'Ring-billed Duck' would be more accurate. They can dive up to 40 feet deep while foraging for aquatic plants, seeds, and invertebrates.",
+      "description": "Ring-necked Ducks are named for a faint cinnamon ring on the male's neck that is very hard to see. The white ring on the bill is much easier to spot. They dive for food, usually in water just a few feet deep.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Duck Identification Studies", "Wetland Bird Research"]
     },
     {
       "id": "889",
       "commonName": "Eastern Screech-Owl",
       "scientificName": "Megascops asio",
-      "description": "These small owls come in red and gray color morphs, set by genetics rather than age, sex, or season, and both can appear in the same brood. They thrive in suburbs, nesting in nest boxes and even mailboxes and planters.",
+      "description": "Eastern Screech-Owls come in red and gray forms. The color doesn't depend on age, sex or season. One nest can even hold chicks of both colors. They live in towns as well as woods.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Owl Color Polymorphism", "Urban Wildlife Studies"]
     },
     {
       "id": "2479",
       "commonName": "Yellow-billed Magpie",
       "scientificName": "Pica nuttalli",
-      "description": "Found only in California's Central Valley and nearby foothills, these magpies are known for 'funerals,' gathering around a dead magpie and calling loudly for long periods. Their numbers have dropped over 60% since the 1960s.",
+      "description": "These magpies live only in California. In the early 2000s, West Nile virus killed about half of them in just two years. Their numbers fell about 76% between 1968 and 2015.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "California Endemic Species", "Corvid Social Behavior"]
     },
     {
@@ -1940,35 +1940,35 @@
       "id": "554",
       "commonName": "Brant",
       "scientificName": "Branta bernicla",
-      "description": "These small dark geese depend so heavily on eelgrass that when disease wiped out eelgrass beds in the 1930s, they nearly went extinct. They nest on remote Arctic tundra and can live over 20 years.",
+      "description": "These small dark geese depend on eelgrass. When disease wiped out Atlantic eelgrass beds in the 1930s, Brant numbers there crashed.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Arctic Breeding Studies", "Eelgrass Ecology Research"]
     },
     {
       "id": "401",
       "commonName": "Black-bellied Plover",
       "scientificName": "Pluvialis squatarola",
-      "description": "Breeding in the high Arctic and wintering on coastlines of every continent except Antarctica, they're true global citizens. Their loud alarm calls warn other shorebirds of danger, and they often lead mixed flocks to safety.",
+      "description": "These wary shorebirds often act as lookouts. When danger nears, their loud alarm calls can send a whole mixed flock of shorebirds into the air.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Arctic Breeding Research"]
     },
     {
       "id": "3046",
       "commonName": "Turkey Vulture",
       "scientificName": "Cathartes aura",
-      "description": "Turkey Vultures can smell carrion from miles away, one of the few birds that find food mainly by scent. They soar for hours without flapping, riding warm rising air, and they defend themselves by vomiting on threats.",
+      "description": "Turkey Vultures are among the few birds that find food mainly by smell. They can sniff out a dead animal hidden under a forest canopy. The part of their brain that handles smell is unusually large.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Scavenger Ecology Studies", "Thermal Soaring Research"]
     },
     {
       "id": "2154",
       "commonName": "Black Scoter",
       "scientificName": "Melanitta americana",
-      "description": "The most marine of North American ducks, they spend nearly their whole lives in saltwater. They dive over 60 feet deep for shellfish, and winter flocks can stretch for miles along the coast.",
+      "description": "Black Scoters nest beside freshwater ponds on the tundra but spend the winter at sea. There they dive for mussels and other shellfish, usually in water less than 30 feet deep.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sea Duck Migration", "Marine Bird Studies"]
     },
     {
       "id": "727",
       "commonName": "Woodhouse's Scrub-Jay",
       "scientificName": "Aphelocoma woodhouseii",
-      "description": "Named after 19th-century naturalist Samuel Washington Woodhouse, these jays bury thousands of acorns each fall and remember where for months, helping oak forests regrow. They boldly mob hawks, owls, and even humans near their nests.",
+      "description": "Named for 19th-century naturalist Samuel Washington Woodhouse, these jays love pine nuts. One bird can hide up to 6,000 pinyon seeds in a single season and remember where many of its caches are.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Scrub-Jay Taxonomy Studies", "Corvid Intelligence Research"]
     },
     {
@@ -1982,35 +1982,35 @@
       "id": "223",
       "commonName": "Blue-gray Gnatcatcher",
       "scientificName": "Polioptila caerulea",
-      "description": "These tiny dynamos are always moving, flicking their tails and hovering almost like hummingbirds. They build beautiful cup nests covered in lichens and spider webs that look like natural knots on tree branches.",
+      "description": "These tiny birds are always on the move, flicking their tails and hovering to snatch insects. Their neat cup nests are bound with spider silk and covered in lichen, which helps hide them from predators.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Gnatcatcher Behavior Studies", "Range Expansion Research"]
     },
     {
       "id": "1524",
       "commonName": "Semipalmated Plover",
       "scientificName": "Charadrius semipalmatus",
-      "description": "These small shorebirds are named for the partial webbing between their toes that helps them walk on soft sand and mud. Their chicks can run and feed themselves within hours of hatching on the Arctic tundra.",
+      "description": "'Semipalmated' means half-webbed, after the small webs between their toes. Their chicks can walk and find their own food within hours of hatching.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Migration Studies", "Arctic Breeding Research"]
     },
     {
       "id": "1802",
       "commonName": "Rusty Blackbird",
       "scientificName": "Euphagus carolinus",
-      "description": "Few North American songbirds have crashed so dramatically, with numbers down over 85% since the 1960s. They're named for the rusty feather edges of fall and winter, and they wade through shallow water like tiny herons to feed.",
+      "description": "Few North American songbirds have crashed so badly, with numbers down 85% or more since the 1960s. They feed in flooded woods, flipping wet leaves in shallow water to find insects and snails.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Blackbird Conservation Studies", "Wetland Bird Research"]
     },
     {
       "id": "2226",
       "commonName": "Ash-throated Flycatcher",
       "scientificName": "Myiarchus cinerascens",
-      "description": "These desert flycatchers handle summers over 110°F, getting most of their water from insects. They nest in odd spots like mailboxes, fence posts, and even old shoes, and often weave snake skins into their nests.",
+      "description": "These flycatchers seem never to drink, getting all their water from the insects they eat. They nest in odd holes, including mailboxes, fence posts, pipes, and even clothes left on a clothesline.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Desert Bird Adaptations", "Flycatcher Nesting Studies"]
     },
     {
       "id": "299",
       "commonName": "Cattle Egret",
       "scientificName": "Bubulcus ibis",
-      "description": "These egrets crossed on their own from Africa to South America in the 1930s, reaching North America by the 1950s. They follow cattle, horses, and even lawn mowers and farm equipment to catch insects stirred up as they move.",
+      "description": "Cattle Egrets crossed the Atlantic from Africa on their own, reaching South America by the late 1800s and Florida by 1941. They follow cattle and other grazing animals to catch the insects they stir up.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Range Expansion Studies", "Commensal Feeding Research"]
     },
     {
@@ -2024,14 +2024,14 @@
       "id": "2088",
       "commonName": "Long-billed Dowitcher",
       "scientificName": "Limnodromus scolopaceus",
-      "description": "These shorebirds feed by probing their long bills deep into mud with rapid up-and-down motions, like a sewing machine needle. Flocks often probe the mud in unison, and they're tame enough to allow birders a close look.",
+      "description": "These shorebirds feed by jabbing their long bills deep into mud with rapid up-and-down motions, like a sewing machine needle. Flocks twitter softly to each other while they feed.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Shorebird Feeding Studies", "Dowitcher Identification Research"]
     },
     {
       "id": "317",
       "commonName": "Red-throated Loon",
       "scientificName": "Gavia stellata",
-      "description": "The smallest and most widespread loons, they're the only loons that can take off from land, so they can nest on tiny ponds. They dive over 200 feet chasing fish, and their wailing calls carry for miles across the tundra.",
+      "description": "The smallest of the world's loons, they are the only loons that can take off from land. Other loons need a long running start across the water to get into the air.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Loon Studies", "Arctic Breeding Research"]
     },
     {
@@ -2045,70 +2045,70 @@
       "id": "2728",
       "commonName": "Red-naped Sapsucker",
       "scientificName": "Sphyrapicus nuchalis",
-      "description": "These woodpeckers drill neat rows of holes in tree bark for sweet sap, and their wells feed over 35 other bird species, many mammals, and countless insects. They interbreed with two other sapsucker species where ranges overlap.",
+      "description": "These woodpeckers drill neat rows of holes in tree bark for sweet sap. Rufous, Calliope, and Broad-tailed Hummingbirds follow them to sip from the wells. They interbreed with two other sapsuckers where ranges meet.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sapsucker Ecology Studies", "Woodpecker Hybridization Research"]
     },
     {
       "id": "441",
       "commonName": "Green Heron",
       "scientificName": "Butorides virescens",
-      "description": "One of the few birds that regularly use tools, Green Herons drop insects, worms, or small objects onto the water to lure fish. When hiding, they often freeze with bills pointed up to blend into reeds and branches.",
+      "description": "Green Herons are among the few birds known to use tools. Some drop bread, insects, or feathers onto the water as bait, then grab the fish that come to investigate.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Tool Use in Birds", "Heron Behavior Studies"]
     },
     {
       "id": "235",
       "commonName": "Northern Goshawk",
       "scientificName": "Accipiter gentilis",
-      "description": "The largest accipiters, these powerful forest hawks can take prey as large as grouse and rabbits. They speed through dense forest steering with long tails, and fiercely attack humans and even bears that come too close to their nests.",
+      "description": "The largest accipiters in North America, these powerful forest hawks fiercely defend their nests. They dive at people who come too close. Rangers have sometimes closed trails near nests to protect hikers.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Raptor Ecology Studies", "Forest Predator Research"]
     },
     {
       "id": "212",
       "commonName": "California Towhee",
       "scientificName": "Melozone crissalis",
-      "description": "These plain brown birds are found almost only in California and often pair for life. They scratch through leaf litter with both feet in a backward-hopping motion, and their metallic 'chink' call is easy to recognize.",
+      "description": "These plain brown birds live mostly in California. Pairs stay together all year and may mate for life. They scratch for food by hopping forward and kicking backward with both feet.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "California Endemic Species", "Chaparral Bird Studies"]
     },
     {
       "id": "2522",
       "commonName": "Red-necked Grebe",
       "scientificName": "Podiceps grisegena",
-      "description": "Courting pairs perform synchronized swimming displays, including the 'weed ceremony,' where they present each other with water plants. They control how deeply they float by trapping air in their feathers.",
+      "description": "Courting pairs perform a series of set displays, each with its own postures and moves, done in a fixed order. One of them is known as the 'weed ceremony.'",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Grebe Courtship Studies", "Aquatic Bird Behavior"]
     },
     {
       "id": "999",
       "commonName": "Rough-legged Hawk",
       "scientificName": "Buteo lagopus",
-      "description": "These Arctic breeders are the only North American hawks with legs feathered all the way to their toes. Unusually for their group, they often hover in place while scanning for prey, and they hunt in weather that grounds other raptors.",
+      "description": "These Arctic breeders are named for legs feathered to the toes, which help keep them warm. Few hawks their size hover in place, but Rough-legged Hawks often do while scanning for prey.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Arctic Raptor Studies", "Hawk Migration Research"]
     },
     {
       "id": "1779",
       "commonName": "Alder Flycatcher",
       "scientificName": "Empidonax alnorum",
-      "description": "They look virtually identical to Willow Flycatchers and were considered the same species until 1973, when scientists found their songs differ. Weighing under half an ounce, they migrate over 5,000 miles to South America.",
+      "description": "They look almost identical to Willow Flycatchers and were treated as one species until 1973. Song is the only sure way to tell them apart. Alders sing a buzzy 'fee-bee-o.'",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Empidonax Identification Studies", "Wetland Bird Research"]
     },
     {
       "id": "195",
       "commonName": "Yellow-bellied Sapsucker",
       "scientificName": "Sphyrapicus varius",
-      "description": "Their neat rows of sap wells feed over 35 other bird species, many mammals, and countless insects. They're the only woodpecker that's completely migratory throughout its range, some flying from Canada to Central America.",
+      "description": "Their neat rows of sap wells feed at least 35 other bird species. Early in spring, before many flowers bloom, Ruby-throated Hummingbirds rely on these sweet wells to refuel.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Sapsucker Ecology Studies", "Migratory Woodpecker Research"]
     },
     {
       "id": "2497",
       "commonName": "Green-tailed Towhee",
       "scientificName": "Pipilo chlorurus",
-      "description": "The smallest towhees live in high mountain shrublands between 5,000 and 11,000 feet. They forage by jumping forward and quickly scratching backward with both feet, and their songs are among the most complex of the sparrows.",
+      "description": "Green-tailed Towhees nest in sagebrush and mountain shrublands, up to about 10,000 feet. In winter they move down to lower country, usually below about 4,000 feet.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Mountain Bird Studies", "Towhee Behavior Research"]
     },
     {
       "id": "2424",
       "commonName": "Common Poorwill",
       "scientificName": "Phalaenoptilus nuttallii",
-      "description": "Poorwills are the only birds known to truly hibernate, some spending weeks or months in a cold, slowed-down state. They hunt by flying low with their huge mouths open, scooping up moths and beetles.",
+      "description": "Common Poorwills are the only birds known to stay in a cold, slowed-down state for weeks at a time, much like hibernation. They hunt by leaping up from the ground to snatch passing insects.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Avian Hibernation Studies", "Desert Bird Adaptations"]
     },
     {
@@ -2122,35 +2122,35 @@
       "id": "1847",
       "commonName": "Wilson's Snipe",
       "scientificName": "Gallinago delicata",
-      "description": "In courtship, males dive from great heights while special tail feathers make an eerie winnowing sound heard over half a mile away. Their flexible bill tips are packed with nerves to feel for worms buried in mud.",
+      "description": "In courtship flights, males circle high and make shallow dives. Air rushing past stiff outer tail feathers makes an eerie winnowing sound. Their flexible bill tips feel for prey in mud.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Snipe Courtship Studies", "Wetland Bird Behavior"]
     },
     {
       "id": "3056",
       "commonName": "Ferruginous Hawk",
       "scientificName": "Buteo regalis",
-      "description": "The largest hawks in North America hunt ground squirrels and prairie dogs on open grasslands. They have the biggest feet and talons of any North American buteo and build stick nests that can be over 3 feet across.",
+      "description": "The largest hawks in North America, Ferruginous Hawks build big stick nests in open country. They nest in lone trees and on cliffs, and sometimes right on the ground.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Grassland Raptor Studies", "Prairie Bird Conservation"]
     },
     {
       "id": "3032",
       "commonName": "Prairie Falcon",
       "scientificName": "Falco mexicanus",
-      "description": "These falcons use incredible speed and agility to chase down ground squirrels and birds across open country. They nest on cliff ledges, often return to the same cliffs for years, and sometimes even hunt on foot.",
+      "description": "These falcons hunt ground squirrels and birds by flying fast and low to surprise them. They nest on cliff ledges and often take over old stick nests left by eagles, hawks, or ravens.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Falcon Hunting Studies", "Range Expansion Research"]
     },
     {
       "id": "1097",
       "commonName": "Golden Eagle",
       "scientificName": "Aquila chrysaetos",
-      "description": "Golden Eagles can dive at over 150 mph and take prey as large as young deer. They can live over 30 years, often mate for life, and spot prey with eyesight up to eight times sharper than ours.",
+      "description": "Golden Eagles can dive at more than 150 miles per hour to catch prey. They can live a long time, too. One wild eagle in Utah was at least 31 years old.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Eagle Ecology Studies", "Raptor Conservation Research"]
     },
     {
       "id": "444",
       "commonName": "Sage Thrasher",
       "scientificName": "Oreoscoptes montanus",
-      "description": "The smallest thrashers can sing nonstop for over 22 minutes, and their mimicry earned them the nickname 'mountain mockingbird.' They often face nest entrances east to catch morning sun and keep eggs shaded in the afternoon.",
+      "description": "One Sage Thrasher was recorded singing for about 22 minutes without stopping. Its long, rich songs once earned the species the name 'mountain mockingbird.'",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Thrasher Song Studies", "Sagebrush Ecosystem Research"]
     },
     {
