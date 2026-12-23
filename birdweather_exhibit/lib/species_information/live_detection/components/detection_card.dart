@@ -232,10 +232,14 @@ class DetectionCard extends StatelessWidget {
                         GlassmorphismTheme.getContentContainerDecoration(),
                     child: LayoutBuilder(
                       builder: (context, constraints) {
+                        // Sized for the trimmed descriptions (~140-240
+                        // chars): at 15px they left the box half empty.
+                        // 17px x 1.25 fits five lines in the 110px box,
+                        // enough for the longest one.
                         final style = TextStyle(
-                          fontSize: 15,
+                          fontSize: 17,
                           color: Colors.white.withValues(alpha: 0.9),
-                          height: 1.3,
+                          height: 1.25,
                         );
                         return AutoScrollingText(
                           // Trimmed to fit so the card reads as a whole
@@ -276,20 +280,11 @@ class DetectionCard extends StatelessWidget {
   }
 }
 
-/// A widget that automatically scrolls text content when it overflows the container.
-///
-/// Key features:
-/// - Smooth forward scrolling with linear animation to prevent twitching
-/// - Fade out/in transition instead of reverse scrolling for seamless looping
-/// - Dynamic padding based on content length to prevent bounce-back on short text
-/// - Strict clamping to actual scroll extent to avoid overshooting
 /// Trims [text] to the most whole sentences that fit in [maxHeight].
 ///
-/// Descriptions in the local dataset run ~900 characters against a box that
-/// holds roughly 400, so something has to give; cutting at a sentence boundary
-/// reads better than a mid-word ellipsis or a scroll the visitor can't finish.
-/// A trailing "(sources)" line is held back and re-attached so attribution
-/// survives the trim.
+/// The local descriptions are written to fit, so this is a safety net for
+/// longer API (Wikipedia) text: cutting at a sentence boundary reads better
+/// than a mid-word ellipsis or a scroll the visitor can't finish.
 String fitDescriptionToBox(
   String text,
   TextStyle style,
@@ -307,20 +302,23 @@ String fitDescriptionToBox(
 
   if (maxWidth <= 0 || heightOf(text) <= maxHeight) return text;
 
-  final sourcesStart = text.lastIndexOf("\n(");
-  final body = sourcesStart == -1 ? text : text.substring(0, sourcesStart);
-  final sources = sourcesStart == -1 ? "" : text.substring(sourcesStart);
-
   for (var sentences = 12; sentences >= 1; sentences--) {
     final candidate =
-        DescriptionTruncation.truncateToSentences(body, maxSentences: sentences) +
-            sources;
+        DescriptionTruncation.truncateToSentences(text, maxSentences: sentences);
     if (heightOf(candidate) <= maxHeight) return candidate;
   }
 
   // Even one sentence overflows; let it scroll rather than showing nothing.
   return text;
 }
+
+/// A widget that automatically scrolls text content when it overflows the container.
+///
+/// Key features:
+/// - Smooth forward scrolling with linear animation to prevent twitching
+/// - Fade out/in transition instead of reverse scrolling for seamless looping
+/// - Dynamic padding based on content length to prevent bounce-back on short text
+/// - Strict clamping to actual scroll extent to avoid overshooting
 
 class AutoScrollingText extends StatefulWidget {
   final String text;
@@ -517,9 +515,18 @@ class _AutoScrollingTextState extends State<AutoScrollingText>
           child: SingleChildScrollView(
             controller: _textScrollController,
             physics: const NeverScrollableScrollPhysics(),
-            child: Text(
-              widget.text,
-              style: widget.style,
+            // At least the box's height, so text that fits sits in the
+            // vertical middle; text that overflows is taller than the
+            // minimum and scrolls from the top as before.
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: widget.height),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: Text(
+                  widget.text,
+                  style: widget.style,
+                ),
+              ),
             ),
           ),
         ),
