@@ -24,7 +24,7 @@
       "id": "483",
       "commonName": "Pine Siskin",
       "scientificName": "Spinus pinus",
-      "description": "These tiny finches can store seeds totaling up to 10% of their body weight in a throat pouch called a crop\u2014enough energy to survive 5-6 hours of subzero temperatures. They follow seed crops in massive movements across the continent.",
+      "description": "These nomads may crowd your feeder one winter and vanish the next, following seed crops in huge 'irruptions' across the continent. They often hang upside down from branch tips to reach conifer cones.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "Audubon Field Guide",
@@ -68,7 +68,7 @@
       "id": "41",
       "commonName": "Golden-crowned Kinglet",
       "scientificName": "Regulus satrapa",
-      "description": "Barely larger than hummingbirds, these tiny dynamos survive -40\u00b0F nights, sometimes huddling together for warmth. Each of their nostrils is covered by a single, tiny feather\u2014unique among North American birds.",
+      "description": "Barely larger than hummingbirds, these tiny dynamos survive -40\u00b0F nights, sometimes huddling together for warmth. Each of their nostrils is covered by a single, tiny feather.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -112,7 +112,7 @@
       "id": "108",
       "commonName": "American Crow",
       "scientificName": "Corvus brachyrhynchos",
-      "description": "Crows are clever tool-makers, shaping wood pieces to probe for food and fashioning cups to carry water. Their families can include up to 15 birds spanning five generations.",
+      "description": "Crows gather in communal roosts of up to two million birds, some in use for over 100 years. Their families can include up to 15 birds, with young from five different years.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -145,7 +145,7 @@
       "id": "316",
       "commonName": "Dark-eyed Junco",
       "scientificName": "Junco hyemalis",
-      "description": "These 'snowbirds' are among North America's most abundant forest birds, with an estimated 630 million of them. Their bright white outer tail feathers flash like signal flags as they flit through the forest understory.",
+      "description": "These 'snowbirds' are among North America's most abundant forest birds, with an estimated 220 million of them. Their bright white outer tail feathers flash like signal flags as they flit through the forest understory.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -156,7 +156,7 @@
       "id": "120",
       "commonName": "Black-capped Chickadee",
       "scientificName": "Poecile atricapillus",
-      "description": "These memory masters can remember thousands of hiding places for their food, and every autumn they grow new brain neurons. The more 'dee' notes in their 'chickadee-dee-dee' call, the bigger the threat they're warning about.",
+      "description": "These memory masters can remember thousands of hiding places for their food. The more 'dee' notes in their 'chickadee-dee-dee' call, the bigger the threat they're warning about.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -167,7 +167,7 @@
       "id": "72",
       "commonName": "Cedar Waxwing",
       "scientificName": "Bombycilla cedrorum",
-      "description": "They're named for the waxy red secretions on their wing tips, whose exact purpose is still unknown. Building one nest takes over 2,500 trips, and they sometimes become intoxicated from eating fermented berries.",
+      "description": "They're named for the waxy red secretions on their wing tips, whose exact purpose is still unknown. Building one nest takes over 2,500 trips. They sometimes become intoxicated from eating fermented berries.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -178,7 +178,7 @@
       "id": "408",
       "commonName": "American Goldfinch",
       "scientificName": "Spinus tristis",
-      "description": "These finches molt their body feathers twice a year, and males turning brilliant yellow in spring is a welcome sign of warm weather. They wait until June or July to nest, when thistles and milkweeds make seeds.",
+      "description": "They molt their body feathers twice a year, and the males' spring yellow is a welcome sign of warm weather. They wait until June or July to nest, when thistles and milkweeds go to seed.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -189,7 +189,7 @@
       "id": "639",
       "commonName": "Lesser Goldfinch",
       "scientificName": "Spinus psaltria",
-      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, creating regional dialects. They flock with American Goldfinches, Pine Siskins, House Finches and even Western Bluebirds.",
+      "description": "These talented mimics weave snippets of other birds' songs into their own wheezy melodies, copying whatever species live nearby. Outside the nesting season they travel in flocks, gathering at feeders and water.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -222,7 +222,7 @@
       "id": "65",
       "commonName": "Northern Flicker",
       "scientificName": "Colaptes auratus",
-      "description": "These woodpeckers prefer hopping on the ground, digging for ants with long barbed tongues. They drum on metal to be as loud as possible\u2014one drumming on an abandoned tractor could be heard half a mile away.",
+      "description": "Unlike most woodpeckers, flickers prefer hopping on the ground, digging for ants with long barbed tongues. They drum on metal to be as loud as possible\u2014one drumming on an abandoned tractor could be heard half a mile away.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -266,7 +266,7 @@
       "id": "365",
       "commonName": "Bewick's Wren",
       "scientificName": "Thryomanes bewickii",
-      "description": "Young males learn their songs between 30 and 60 days old from neighboring adult males rather than their fathers, changing a note here and a syllable there to make a melody that's theirs for life.",
+      "description": "Young males learn their songs when they are 30 to 60 days old, from neighboring adult males rather than their fathers, changing a note here and a syllable there to make a melody that's theirs for life.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -310,7 +310,7 @@
       "id": "565",
       "commonName": "Black-billed Magpie",
       "scientificName": "Pica hudsonia",
-      "description": "These bold birds would enter tents to steal food, as Plains Indians and Lewis and Clark both reported. They pick ticks off deer and moose, but cache most of them alive rather than eating them right away.",
+      "description": "These bold birds followed Plains Indian hunting parties to scavenge bison kills. Lewis and Clark reported magpies entering their tents to steal food.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -332,7 +332,7 @@
       "id": "75",
       "commonName": "Common Raven",
       "scientificName": "Corvus corax",
-      "description": "Among the smartest birds on Earth, ravens can fly upside down for over half a mile, and young birds play by dropping sticks and diving to catch them. In captivity, they can mimic human words.",
+      "description": "Ravens are among the smartest birds on Earth. They roll and somersault in flight. Young birds play by dropping sticks and diving to catch them. In captivity, ravens can mimic human words.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -365,7 +365,7 @@
       "id": "374",
       "commonName": "Mourning Dove",
       "scientificName": "Zenaida macroura",
-      "description": "These doves can pack a record-breaking 17,200 bluegrass seeds into their crop in a single feeding. Their wings whistle sharply on takeoff, and the U.S. population is estimated at 350 million birds.",
+      "description": "These doves gulp down seeds fast and store them in their crop, a pouch in the throat, then fly to a safe perch to digest. One dove was found holding 17,200 bluegrass seeds.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -387,7 +387,7 @@
       "id": "130",
       "commonName": "Mallard",
       "scientificName": "Anas platyrhynchos",
-      "description": "Mallards are the ancestors of nearly all domestic duck breeds. The classic 'quack' is made only by females\u2014males make a quieter, rasping sound. Migrating flocks have been clocked at 55 miles per hour.",
+      "description": "Mallards are the ancestors of nearly all domestic duck breeds. The classic 'quack' is made only by females\u2014males make a quieter, rasping sound. Mallards can fly up to 55 miles per hour.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -398,7 +398,7 @@
       "id": "473",
       "commonName": "Western Tanager",
       "scientificName": "Piranga ludoviciana",
-      "description": "Their brilliant red head feathers get their color from a rare pigment they can't make themselves, so they get it from insects they eat. They're the northernmost tanagers in the world.",
+      "description": "Around 1900, these birds were considered serious pests in cherry orchards. Today they are protected and recognized as beneficial insect-eaters.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -409,7 +409,7 @@
       "id": "53",
       "commonName": "European Starling",
       "scientificName": "Sturnus vulgaris",
-      "description": "These mimics can learn the calls of up to 20 other bird species. From a few birds released in Central Park in the 1890s, they've grown to an estimated 93 million, ranging from Alaska to Mexico.",
+      "description": "These mimics can learn the calls of up to 20 other bird species. From a few birds released in New York's Central Park in the 1890s, they've spread from Alaska to Mexico to become one of North America's most common birds.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -442,7 +442,7 @@
       "id": "743",
       "commonName": "Tree Swallow",
       "scientificName": "Tachycineta bicolor",
-      "description": "Migrating flocks of hundreds of thousands swirl like tornadoes above cattail marshes before dropping down to roost. They winter farther north than any other American swallow, eating bayberries when insects are scarce.",
+      "description": "Migrating flocks of hundreds of thousands swirl like tornadoes above cattail marshes before dropping down to roost. They winter farther north than any other American swallow.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -453,7 +453,7 @@
       "id": "24",
       "commonName": "Downy Woodpecker",
       "scientificName": "Dryobates pubescens",
-      "description": "North America's smallest woodpecker can balance on slender plant galls and sycamore seed balls to reach insects bigger woodpeckers can't. In winter, they join flocks with chickadees and nuthatches.",
+      "description": "North America's smallest woodpecker is barely larger than a nuthatch. It can balance on slender plant galls and sycamore seed balls to pick out insects that bigger woodpeckers can't reach.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -496,7 +496,7 @@
       "id": "194",
       "commonName": "Great Horned Owl",
       "scientificName": "Bubo virginianus",
-      "description": "Their clenched talons take 28 pounds of force to open. They're one of the few predators that regularly hunt skunks, and their extremely soft feathers let them fly almost silently.",
+      "description": "Their clenched talons take 28 pounds of force to open. They're one of the few predators that regularly hunt skunks. Extremely soft feathers let them fly almost silently.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -683,7 +683,7 @@
       "id": "767",
       "commonName": "Wilson's Warbler",
       "scientificName": "Cardellina pusilla",
-      "description": "These tiny yellow warblers weigh about as much as two pennies, yet some travel over 5,000 miles twice a year. Males wear black caps that make them look like they have on tiny berets.",
+      "description": "These tiny yellow warblers weigh about as much as two pennies, yet they pass through every state in the lower 48 on migration. Males wear black caps that make them look like they have on tiny berets.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -716,7 +716,7 @@
       "id": "209",
       "commonName": "Belted Kingfisher",
       "scientificName": "Megaceryle alcyon",
-      "description": "Unusually, females are more colorful than males, with a rusty-red belt as well as a blue one. They dig nest tunnels 3-6 feet deep into riverbanks, and dive headfirst at up to 25 mph to catch fish.",
+      "description": "Unlike most birds, females are more colorful than males, with a rusty-red belt as well as a blue one. They dig nest tunnels 3-6 feet deep into riverbanks.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -738,7 +738,7 @@
       "id": "470",
       "commonName": "Red-tailed Hawk",
       "scientificName": "Buteo jamaicensis",
-      "description": "North America's most common hawk, with eyesight 8 times sharper than ours. Their piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a Bald Eagle.",
+      "description": "This is North America's most common hawk, with eyesight several times sharper than ours. Its piercing 'keeeeee-arrr' scream is the classic hawk call in movies and TV, even when the bird on screen is a Bald Eagle.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -804,7 +804,7 @@
       "id": "3925",
       "commonName": "Ruby-crowned Kinglet",
       "scientificName": "Corthylio calendula",
-      "description": "Constantly in motion, they flick their wings every few seconds. Weighing less than a quarter of an ounce, they can survive -40\u00b0F by lowering their body temperature by up to 20 degrees at night.",
+      "description": "These tiny birds, about a quarter of an ounce, flick their wings every few seconds. Males hide a bright red crown patch that they flash only when excited or agitated.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -958,7 +958,7 @@
       "id": "272",
       "commonName": "House Wren",
       "scientificName": "Troglodytes aedon",
-      "description": "Their bubbling songs can hold over 100 notes. They'll nest in almost any cavity, from nest boxes to old boots, mailboxes, and even the pockets of clothes left hanging on clotheslines.",
+      "description": "Males sing a bubbling, tumbling song that rises and then falls. They'll nest in almost any cavity, from nest boxes to old boots, mailboxes, and even the pockets of clothes left hanging on clotheslines.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -980,7 +980,7 @@
       "id": "688",
       "commonName": "Warbling Vireo",
       "scientificName": "Vireo gilvus",
-      "description": "Plain-looking but among North America's most persistent singers, males can sing over 3,000 songs a day. They weave hanging cup nests from plant fibers and spider webs that can survive strong storms.",
+      "description": "These plain-looking birds are among North America's most persistent singers. Males sing all day, even from the nest while sitting on eggs. Their hanging nests of plant fibers and spider webs can survive strong storms.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -991,7 +991,7 @@
       "id": "1784",
       "commonName": "Hammond's Flycatcher",
       "scientificName": "Empidonax hammondii",
-      "description": "Part of a notoriously hard-to-identify flycatcher group, they give themselves away with a 'se-lip' call like a sharp hiccup. They migrate thousands of miles while weighing about as much as three pennies.",
+      "description": "Part of a notoriously hard-to-identify flycatcher group, they give themselves away with a sharp 'peek' call. They migrate thousands of miles while weighing about a third of an ounce.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1046,7 +1046,7 @@
       "id": "699",
       "commonName": "American Kestrel",
       "scientificName": "Falco sparverius",
-      "description": "North America's smallest raptor can see ultraviolet light, helping it follow the UV-reflective urine trails voles and mice leave in the grass. They can hover in place like tiny helicopters while hunting.",
+      "description": "The American Kestrel is North America's smallest falcon. It hovers in place like a tiny helicopter while scanning for prey, and pumps its tail up and down when perched.",
       "sources": [
         "Cornell Lab of Ornithology All About Birds",
         "National Audubon Society",
@@ -1129,7 +1129,7 @@
       "id": "975",
       "commonName": "Eastern Kingbird",
       "scientificName": "Tyrannus tyrannus",
-      "description": "Their scientific name, 'Tyrannus tyrannus,' means 'tyrant of tyrants.' They fearlessly attack hawks, crows, and squirrels, and have been known to knock Blue Jays right out of trees.",
+      "description": "Their scientific name, 'Tyrannus tyrannus,' means 'tyrant' twice over. They fearlessly attack hawks, crows, and squirrels, and have been known to knock Blue Jays right out of trees.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "American Bird Conservancy", "Boreal Songbird Initiative"]
     },
     {
@@ -1157,7 +1157,7 @@
       "id": "2374",
       "commonName": "Lazuli Bunting",
       "scientificName": "Passerina amoena",
-      "description": "Young males arrive without songs of their own, then compose their own lifelong songs by mixing fragments from several older males nearby. Neighbors end up with similar songs, forming 'song neighborhoods.'",
+      "description": "Young males arrive on the breeding grounds without a song. They compose their own lifelong songs by mixing fragments from several older males nearby, so neighbors end up with similar songs, forming 'song neighborhoods.'",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Animal Diversity Web", "Birds of the World"]
     },
     {
@@ -1262,14 +1262,14 @@
       "id": "382",
       "commonName": "Clark's Nutcracker",
       "scientificName": "Nucifraga columbiana",
-      "description": "They bury tens of thousands of seeds each summer, carrying them in a special pouch under the tongue, and remember where most of them are. The seeds they forget can grow into entire pine forests.",
+      "description": "They bury tens of thousands of seeds each summer, carrying them in a special pouch under the tongue, and remember where most of them are. Seeds they forget can sprout into new pines.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Lewis and Clark Expedition Records", "Whitebark Pine Research"]
     },
     {
       "id": "640",
       "commonName": "Northern Rough-winged Swallow",
       "scientificName": "Stelgidopteryx serripennis",
-      "description": "Tiny hooks on the edges of their wing feathers feel like a rough file, giving them their name. They can molt some feathers while still in flight, taking around 100 days to grow new plumage.",
+      "description": "Tiny hooks on the edges of their wing feathers feel like a rough file, giving them their name. Western birds like ours fly south to northwest Mexico to grow their new feathers each year.",
       "sources": ["Cornell Lab of Ornithology All About Birds", "Swallow Flight Mechanics Research", "Avian Molt Studies"]
     },
     {
