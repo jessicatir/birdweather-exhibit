@@ -25,6 +25,8 @@ class ExhibitInfoCard extends ConsumerWidget {
   static const String _credit =
       "Exhibit by Allie & Jessica Tir.\n"
       "Built in Flutter 3.29.3 using the BirdWeather API/PUC.\n\n"
+      "Species descriptions adapted from the Cornell Lab of Ornithology, "
+      "the National Audubon Society, Birds of the World, and other sources.\n\n"
       "Special thanks to Dr. Jennifer Phillips for funding the listening station "
       "equipment. "
       "Thanks to Sarah Termondt for assistance with station installation.";

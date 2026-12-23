@@ -1,5 +1,6 @@
 import "package:birdweather_exhibit/species_information/live_detection/components/live_detection_status_indicator.dart";
 import "package:birdweather_exhibit/theme/glassmorphism_theme.dart";
+import "package:birdweather_exhibit/utils/description_truncation.dart";
 import "package:flutter/material.dart";
 import "package:flutter_animate/flutter_animate.dart";
 
@@ -60,6 +61,14 @@ class AnimatedDetectionCard extends StatelessWidget {
 }
 
 class DetectionCard extends StatelessWidget {
+  /// Height of the description box. Unchanged from the original layout.
+  ///
+  /// Three cards have to fit the exhibit's 1080px-tall viewport, and the rest
+  /// of a card is ~192px of chrome, so this could go to about 150 at most --
+  /// but the current proportions are deliberate, so text is trimmed to fit
+  /// this box rather than the box being grown to fit the text.
+  static const double descriptionBoxHeight = 110.0;
+
   final String imageUrl;
   final String commonName;
   final String scientificName;
@@ -221,16 +230,30 @@ class DetectionCard extends StatelessWidget {
                     padding: const EdgeInsets.all(16),
                     decoration:
                         GlassmorphismTheme.getContentContainerDecoration(),
-                    child: AutoScrollingText(
-                      text: description,
-                      style: TextStyle(
-                        fontSize: 15,
-                        color: Colors.white.withValues(alpha: 0.9),
-                        height: 1.3,
-                      ),
-                      height: 110.0,
-                      scrollDuration: const Duration(seconds: 28),
-                      pauseDuration: const Duration(seconds: 3),
+                    child: LayoutBuilder(
+                      builder: (context, constraints) {
+                        final style = TextStyle(
+                          fontSize: 15,
+                          color: Colors.white.withValues(alpha: 0.9),
+                          height: 1.3,
+                        );
+                        return AutoScrollingText(
+                          // Trimmed to fit so the card reads as a whole
+                          // rather than scrolling past a visitor. Scrolling
+                          // stays in place as a fallback for anything that
+                          // still overflows.
+                          text: fitDescriptionToBox(
+                            description,
+                            style,
+                            constraints.maxWidth,
+                            descriptionBoxHeight,
+                          ),
+                          style: style,
+                          height: descriptionBoxHeight,
+                          scrollDuration: const Duration(seconds: 28),
+                          pauseDuration: const Duration(seconds: 3),
+                        );
+                      },
                     ),
                   ),
                 ],
@@ -260,6 +283,45 @@ class DetectionCard extends StatelessWidget {
 /// - Fade out/in transition instead of reverse scrolling for seamless looping
 /// - Dynamic padding based on content length to prevent bounce-back on short text
 /// - Strict clamping to actual scroll extent to avoid overshooting
+/// Trims [text] to the most whole sentences that fit in [maxHeight].
+///
+/// Descriptions in the local dataset run ~900 characters against a box that
+/// holds roughly 400, so something has to give; cutting at a sentence boundary
+/// reads better than a mid-word ellipsis or a scroll the visitor can't finish.
+/// A trailing "(sources)" line is held back and re-attached so attribution
+/// survives the trim.
+String fitDescriptionToBox(
+  String text,
+  TextStyle style,
+  double maxWidth,
+  double maxHeight,
+) {
+  double heightOf(String candidate) {
+    final painter = TextPainter(
+      text: TextSpan(text: candidate, style: style),
+      textDirection: TextDirection.ltr,
+      maxLines: null,
+    )..layout(maxWidth: maxWidth);
+    return painter.size.height;
+  }
+
+  if (maxWidth <= 0 || heightOf(text) <= maxHeight) return text;
+
+  final sourcesStart = text.lastIndexOf("\n(");
+  final body = sourcesStart == -1 ? text : text.substring(0, sourcesStart);
+  final sources = sourcesStart == -1 ? "" : text.substring(sourcesStart);
+
+  for (var sentences = 12; sentences >= 1; sentences--) {
+    final candidate =
+        DescriptionTruncation.truncateToSentences(body, maxSentences: sentences) +
+            sources;
+    if (heightOf(candidate) <= maxHeight) return candidate;
+  }
+
+  // Even one sentence overflows; let it scroll rather than showing nothing.
+  return text;
+}
+
 class AutoScrollingText extends StatefulWidget {
   final String text;
   final TextStyle? style;
@@ -341,10 +403,10 @@ class _AutoScrollingTextState extends State<AutoScrollingText>
       maxLines: null,
     );
 
-    // Use the container width minus padding
-    const containerWidth = 480.0 -
-        32.0 -
-        32.0; // card width - card padding - container padding (16*2)
+    // Card width - card padding - container padding (16*2). The card is 500
+    // wide, so this is 436; the old value of 480 under-measured the width and
+    // therefore over-estimated the height, scrolling text that actually fit.
+    const containerWidth = 500.0 - 32.0 - 32.0;
     textPainter.layout(maxWidth: containerWidth);
     _textHeight = textPainter.size.height;
 

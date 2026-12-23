@@ -37,16 +37,11 @@ class SpeciesDescriptionProvider extends _$SpeciesDescriptionProvider {
         debugPrint(
             "Using local description for species $speciesId (${localSpecies.commonName})");
 
-        // Format the description with sources
-        final description = localSpecies.description;
-        final sources = localSpecies.sources;
-
-        if (sources.isNotEmpty) {
-          final sourcesText = sources.join(", ");
-          return "$description\n\n($sourcesText)";
-        } else {
-          return description;
-        }
+        // Attribution is deliberately not returned per species. In the
+        // detection card it cost 2-3 lines of a box that holds about 5,
+        // crowding out the description it was crediting. The sources are
+        // credited once in ExhibitInfoCard instead.
+        return localSpecies.description;
       }
 
       // Species not found in local dataset, use truncated API description
@@ -65,8 +60,8 @@ class SpeciesDescriptionProvider extends _$SpeciesDescriptionProvider {
       debugPrint(
           "Using truncated API description for species $speciesId (${truncatedDescription.length} chars)");
 
-      // Append Wikipedia source for API descriptions
-      return "$truncatedDescription\n\n(Wikipedia)";
+      // Credited once in ExhibitInfoCard rather than on every card.
+      return truncatedDescription;
     } catch (e, stackTrace) {
       debugPrint("Error resolving description for species $speciesId: $e");
       debugPrint("Stack trace: $stackTrace");
@@ -78,7 +73,7 @@ class SpeciesDescriptionProvider extends _$SpeciesDescriptionProvider {
           fallbackDescription,
           maxSentences: 4,
         );
-        return "$truncatedDescription\n\n(Wikipedia)";
+        return truncatedDescription;
       }
 
       return "";
